@@ -1,0 +1,3745 @@
+[
+  {
+    "timestamp": "2025-07-01T00:00:00",
+    "cash": 10000.0,
+    "total_equity": 10000.0,
+    "portfolio_value": 10000.0,
+    "positions": {}
+  },
+  {
+    "timestamp": "2025-07-01T00:05:00",
+    "cash": 4996.999599999999,
+    "total_equity": 9997.9996,
+    "portfolio_value": 9997.9996,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023321482910483752,
+        "entry_price": 107218.73946,
+        "current_price": 107218.73946,
+        "market_value": 2500.5,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0028521114048354,
+        "entry_price": 2493.3885779999996,
+        "current_price": 2493.3885779999996,
+        "market_value": 2500.5,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:10:00",
+    "cash": 4996.999599999999,
+    "total_equity": 9997.586332226823,
+    "portfolio_value": 9997.586332226823,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023321482910483752,
+        "entry_price": 107218.73946,
+        "current_price": 107277.5,
+        "market_value": 2501.870382929421,
+        "unrealized_pnl": 1.3703829294208656
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0028521114048354,
+        "entry_price": 2493.3885779999996,
+        "current_price": 2491.61,
+        "market_value": 2498.7163492974023,
+        "unrealized_pnl": -1.783650702597658
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:15:00",
+    "cash": 2995.735756939755,
+    "total_equity": 9999.51803887812,
+    "portfolio_value": 9999.51803887812,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023321482910483752,
+        "entry_price": 107218.73946,
+        "current_price": 107374.0,
+        "market_value": 2504.120906030282,
+        "unrealized_pnl": 3.6209060302825478
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0028521114048354,
+        "entry_price": 2493.3885779999996,
+        "current_price": 2492.09,
+        "market_value": 2499.1977183108766,
+        "unrealized_pnl": -1.3022816891233189
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 12.88783842301844,
+        "entry_price": 155.221038,
+        "current_price": 155.221038,
+        "market_value": 2000.4636575972054,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:20:00",
+    "cash": 5682.832903048055,
+    "total_equity": 9979.357892353331,
+    "portfolio_value": 9979.357892353331,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023321482910483752,
+        "entry_price": 107218.73946,
+        "current_price": 107207.8,
+        "market_value": 2500.24487557056,
+        "unrealized_pnl": -0.255124429439784
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4015339219261046,
+        "entry_price": 2493.3885779999996,
+        "current_price": 2485.3028400000003,
+        "market_value": 997.9333965192861,
+        "unrealized_pnl": -3.2466980908066603
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.164983302064222,
+        "entry_price": 155.221038,
+        "current_price": 154.56907999999999,
+        "market_value": 798.3467172154288,
+        "unrealized_pnl": -3.3673521836472253
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:25:00",
+    "cash": 9970.28351590584,
+    "total_equity": 9970.28351590584,
+    "portfolio_value": 9970.28351590584,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:30:00",
+    "cash": 9970.28351590584,
+    "total_equity": 9970.28351590584,
+    "portfolio_value": 9970.28351590584,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:35:00",
+    "cash": 5281.438268595949,
+    "total_equity": 9968.408727722188,
+    "portfolio_value": 9968.408727722188,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01860927790011533,
+        "entry_price": 107175.33077999999,
+        "current_price": 107175.33077999999,
+        "market_value": 1994.4555145218042,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6020605656051738,
+        "entry_price": 2484.536808,
+        "current_price": 2484.536808,
+        "market_value": 1495.8416358913532,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.7720801735007194,
+        "entry_price": 153.970788,
+        "current_price": 153.970788,
+        "market_value": 1196.6733087130824,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:40:00",
+    "cash": 5281.438268595949,
+    "total_equity": 9973.802591498665,
+    "portfolio_value": 9973.802591498665,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01860927790011533,
+        "entry_price": 107175.33077999999,
+        "current_price": 107240.2,
+        "market_value": 1995.662683863948,
+        "unrealized_pnl": 1.207169342143864
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6020605656051738,
+        "entry_price": 2484.536808,
+        "current_price": 2487.37,
+        "market_value": 1497.5473890693413,
+        "unrealized_pnl": 1.7057531779880861
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.7720801735007194,
+        "entry_price": 153.970788,
+        "current_price": 154.29,
+        "market_value": 1199.154249969426,
+        "unrealized_pnl": 2.4809412563434585
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:45:00",
+    "cash": 3689.832433742182,
+    "total_equity": 9975.402214228889,
+    "portfolio_value": 9975.402214228889,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02603979082148518,
+        "entry_price": 107205.61270898505,
+        "current_price": 107281.452,
+        "market_value": 2793.5865691052027,
+        "unrealized_pnl": 1.9748392740791936
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8014381448348933,
+        "entry_price": 2485.845624929568,
+        "current_price": 2489.79786,
+        "market_value": 1995.4189779322874,
+        "unrealized_pnl": 3.167471942798366
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.69963036725739,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.290852,
+        "market_value": 1496.5642334492156,
+        "unrealized_pnl": 2.4875630686512
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:50:00",
+    "cash": 3689.832433742182,
+    "total_equity": 9980.219212413258,
+    "portfolio_value": 9980.219212413258,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02603979082148518,
+        "entry_price": 107205.61270898505,
+        "current_price": 107300.9,
+        "market_value": 2794.0929909570987,
+        "unrealized_pnl": 2.4812611259751614
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8014381448348933,
+        "entry_price": 2485.845624929568,
+        "current_price": 2492.04,
+        "market_value": 1997.2159144543475,
+        "unrealized_pnl": 4.964408464858342
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.69963036725739,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.55,
+        "market_value": 1499.0778732596298,
+        "unrealized_pnl": 5.0012028790653185
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T00:55:00",
+    "cash": 3689.832433742182,
+    "total_equity": 9982.255235346012,
+    "portfolio_value": 9982.255235346012,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02603979082148518,
+        "entry_price": 107205.61270898505,
+        "current_price": 107327.8,
+        "market_value": 2794.7934613301973,
+        "unrealized_pnl": 3.18173149907334
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8014381448348933,
+        "entry_price": 2485.845624929568,
+        "current_price": 2491.77,
+        "market_value": 1996.999526155242,
+        "unrealized_pnl": 4.748020165752935
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.69963036725739,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.71,
+        "market_value": 1500.6298141183909,
+        "unrealized_pnl": 6.553143737826468
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:00:00",
+    "cash": 4389.630715220331,
+    "total_equity": 9979.101940930293,
+    "portfolio_value": 9979.101940930293,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02603979082148518,
+        "entry_price": 107205.61270898505,
+        "current_price": 107307.5,
+        "market_value": 2794.2648535765206,
+        "unrealized_pnl": 2.653123745397115
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8014381448348933,
+        "entry_price": 2485.845624929568,
+        "current_price": 2491.76,
+        "market_value": 1996.991511773794,
+        "unrealized_pnl": 4.740005784304776
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.4691,
+        "market_value": 798.2148603596479,
+        "unrealized_pnl": 2.2463395281430967
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:05:00",
+    "cash": 4389.630715220331,
+    "total_equity": 9983.14352600693,
+    "portfolio_value": 9983.14352600693,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02603979082148518,
+        "entry_price": 107205.61270898505,
+        "current_price": 107368.3,
+        "market_value": 2795.8480728584673,
+        "unrealized_pnl": 4.23634302734349
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8014381448348933,
+        "entry_price": 2485.845624929568,
+        "current_price": 2493.79,
+        "market_value": 1998.6184312078085,
+        "unrealized_pnl": 6.366925218319405
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.63,
+        "market_value": 799.0463067203237,
+        "unrealized_pnl": 3.077785888818894
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:10:00",
+    "cash": 6689.701001124923,
+    "total_equity": 9987.437560302827,
+    "portfolio_value": 9987.437560302827,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013947353469701603,
+        "entry_price": 107205.61270898505,
+        "current_price": 107410.91352,
+        "market_value": 1498.0979773669908,
+        "unrealized_pnl": 2.863402978841959
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4000383531492979,
+        "entry_price": 2485.845624929568,
+        "current_price": 2496.5905820000003,
+        "market_value": 998.7319849113273,
+        "unrealized_pnl": 4.298394931115548
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.99,
+        "market_value": 800.906596899586,
+        "unrealized_pnl": 4.938076068081181
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:15:00",
+    "cash": 6689.701001124923,
+    "total_equity": 9987.841382484512,
+    "portfolio_value": 9987.841382484512,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013947353469701603,
+        "entry_price": 107205.61270898505,
+        "current_price": 107430.8,
+        "market_value": 1498.3753411328191,
+        "unrealized_pnl": 3.140766744670125
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4000383531492979,
+        "entry_price": 2485.845624929568,
+        "current_price": 2496.39,
+        "market_value": 998.6517444183758,
+        "unrealized_pnl": 4.218154438163998
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 155.03,
+        "market_value": 801.1132958083929,
+        "unrealized_pnl": 5.144774976888053
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:20:00",
+    "cash": 7887.088565189911,
+    "total_equity": 9986.286653902922,
+    "portfolio_value": 9986.286653902922,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007435841854440937,
+        "entry_price": 107205.61270898505,
+        "current_price": 107428.51000000001,
+        "market_value": 798.8214110182267,
+        "unrealized_pnl": 1.657429005770545
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.20020336711888767,
+        "entry_price": 2485.845624929568,
+        "current_price": 2493.781144,
+        "market_value": 499.2633818863917,
+        "unrealized_pnl": 1.5887176377365995
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 155.03,
+        "market_value": 801.1132958083929,
+        "unrealized_pnl": 5.144774976888053
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:25:00",
+    "cash": 7887.088565189911,
+    "total_equity": 9984.322708293901,
+    "portfolio_value": 9984.322708293901,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007435841854440937,
+        "entry_price": 107205.61270898505,
+        "current_price": 107359.9,
+        "market_value": 798.3112379085935,
+        "unrealized_pnl": 1.1472558961372399
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.20020336711888767,
+        "entry_price": 2485.845624929568,
+        "current_price": 2491.94,
+        "market_value": 498.89477865824097,
+        "unrealized_pnl": 1.220114409585865
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.82,
+        "market_value": 800.0281265371565,
+        "unrealized_pnl": 4.059605705651719
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:30:00",
+    "cash": 7887.088565189911,
+    "total_equity": 9987.35047901014,
+    "portfolio_value": 9987.35047901014,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007435841854440937,
+        "entry_price": 107205.61270898505,
+        "current_price": 107440.0,
+        "market_value": 798.9068488411342,
+        "unrealized_pnl": 1.7428668286780022
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.20020336711888767,
+        "entry_price": 2485.845624929568,
+        "current_price": 2498.41,
+        "market_value": 500.19009444350013,
+        "unrealized_pnl": 2.515430194845028
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 155.04,
+        "market_value": 801.1649705355945,
+        "unrealized_pnl": 5.196449704089734
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:35:00",
+    "cash": 7887.088565189911,
+    "total_equity": 9985.158358740042,
+    "portfolio_value": 9985.158358740042,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007435841854440937,
+        "entry_price": 107205.61270898505,
+        "current_price": 107343.3,
+        "market_value": 798.1878029338098,
+        "unrealized_pnl": 1.0238209213535852
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.20020336711888767,
+        "entry_price": 2485.845624929568,
+        "current_price": 2495.44,
+        "market_value": 499.5954904431571,
+        "unrealized_pnl": 1.9208261945019718
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.167472720172824,
+        "entry_price": 154.0343924263395,
+        "current_price": 154.87,
+        "market_value": 800.2865001731652,
+        "unrealized_pnl": 4.317979341660418
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:40:00",
+    "cash": 9981.742220878677,
+    "total_equity": 9981.742220878677,
+    "portfolio_value": 9981.742220878677,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:45:00",
+    "cash": 9981.742220878677,
+    "total_equity": 9981.742220878677,
+    "portfolio_value": 9981.742220878677,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:50:00",
+    "cash": 9981.742220878677,
+    "total_equity": 9981.742220878677,
+    "portfolio_value": 9981.742220878677,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T01:55:00",
+    "cash": 6286.281356920962,
+    "total_equity": 9980.264627570417,
+    "portfolio_value": 9980.264627570417,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013970665166879734,
+        "entry_price": 107193.23436,
+        "current_price": 107193.23436,
+        "market_value": 1497.560785398428,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4815080544880011,
+        "entry_price": 2488.117524,
+        "current_price": 2488.117524,
+        "market_value": 1198.0486283187422,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 154.36086600000002,
+        "market_value": 998.3738569322853,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:00:00",
+    "cash": 6286.281356920962,
+    "total_equity": 9978.227825549953,
+    "portfolio_value": 9978.227825549953,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013970665166879734,
+        "entry_price": 107193.23436,
+        "current_price": 107189.3,
+        "market_value": 1497.505819772222,
+        "unrealized_pnl": -0.054965626205955
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4815080544880011,
+        "entry_price": 2488.117524,
+        "current_price": 2487.64,
+        "market_value": 1197.818696666531,
+        "unrealized_pnl": -0.22993165221128153
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 154.09,
+        "market_value": 996.6219521902387,
+        "unrealized_pnl": -1.7519047420466831
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:05:00",
+    "cash": 6286.281356920962,
+    "total_equity": 9979.297584901498,
+    "portfolio_value": 9979.297584901498,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013970665166879734,
+        "entry_price": 107193.23436,
+        "current_price": 107210.0,
+        "market_value": 1497.7950125411762,
+        "unrealized_pnl": 0.23422714274841483
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4815080544880011,
+        "entry_price": 2488.117524,
+        "current_price": 2490.47,
+        "market_value": 1199.181364460732,
+        "unrealized_pnl": 1.1327361419897266
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 154.0,
+        "market_value": 996.0398509786278,
+        "unrealized_pnl": -2.3340059536575914
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:10:00",
+    "cash": 6286.281356920962,
+    "total_equity": 9979.217176649794,
+    "portfolio_value": 9979.217176649794,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.013970665166879734,
+        "entry_price": 107193.23436,
+        "current_price": 107233.0,
+        "market_value": 1498.1163378400145,
+        "unrealized_pnl": 0.5555524415866487
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4815080544880011,
+        "entry_price": 2488.117524,
+        "current_price": 2489.77,
+        "market_value": 1198.8443088225904,
+        "unrealized_pnl": 0.7956805038482133
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 153.99,
+        "market_value": 995.9751730662266,
+        "unrealized_pnl": -2.398683866058742
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:15:00",
+    "cash": 4890.944716102142,
+    "total_equity": 9979.88792747691,
+    "portfolio_value": 9979.88792747691,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01674872802631811,
+        "entry_price": 107207.0206722896,
+        "current_price": 107276.35097999999,
+        "market_value": 1796.7424262198638,
+        "unrealized_pnl": 1.1611944678222998
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6012571324110041,
+        "entry_price": 2488.5438212787244,
+        "current_price": 2490.2579520000004,
+        "market_value": 1497.2853551832202,
+        "unrealized_pnl": 1.030633322052001
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 154.05,
+        "market_value": 996.3632405406339,
+        "unrealized_pnl": -2.01061639165147
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.212238670729058,
+        "entry_price": 658.741722,
+        "current_price": 658.741722,
+        "market_value": 798.5521894310507,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:20:00",
+    "cash": 4890.944716102142,
+    "total_equity": 9979.229269322368,
+    "portfolio_value": 9979.229269322368,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01674872802631811,
+        "entry_price": 107207.0206722896,
+        "current_price": 107265.9,
+        "market_value": 1796.5673855982354,
+        "unrealized_pnl": 0.9861538461939077
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6012571324110041,
+        "entry_price": 2488.5438212787244,
+        "current_price": 2490.99,
+        "market_value": 1497.725504264487,
+        "unrealized_pnl": 1.470782403318848
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 153.9,
+        "market_value": 995.3930718546158,
+        "unrealized_pnl": -2.9807850776696507
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.212238670729058,
+        "entry_price": 658.741722,
+        "current_price": 658.78,
+        "market_value": 798.5985915028888,
+        "unrealized_pnl": 0.04640207183815616
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:25:00",
+    "cash": 4890.944716102142,
+    "total_equity": 9980.801722422442,
+    "portfolio_value": 9980.801722422442,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01674872802631811,
+        "entry_price": 107207.0206722896,
+        "current_price": 107281.6,
+        "market_value": 1796.830340628249,
+        "unrealized_pnl": 1.2491088762072968
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6012571324110041,
+        "entry_price": 2488.5438212787244,
+        "current_price": 2493.41,
+        "market_value": 1499.1805465249217,
+        "unrealized_pnl": 2.9258246637535215
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 153.87,
+        "market_value": 995.1990381174121,
+        "unrealized_pnl": -3.1748188148732868
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.212238670729058,
+        "entry_price": 658.741722,
+        "current_price": 658.82,
+        "market_value": 798.647081049718,
+        "unrealized_pnl": 0.09489161866741219
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:30:00",
+    "cash": 4492.613451894042,
+    "total_equity": 9980.319165867928,
+    "portfolio_value": 9980.319165867928,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.020457999583874405,
+        "entry_price": 107232.04965216434,
+        "current_price": 107345.06472000001,
+        "market_value": 2196.065289372731,
+        "unrealized_pnl": 2.312062210753738
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6012571324110041,
+        "entry_price": 2488.5438212787244,
+        "current_price": 2491.83,
+        "market_value": 1498.2305602557124,
+        "unrealized_pnl": 1.9758383945441789
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.46779124012096,
+        "entry_price": 154.36086600000002,
+        "current_price": 153.93,
+        "market_value": 995.5871055918194,
+        "unrealized_pnl": -2.7867513404660147
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.212238670729058,
+        "entry_price": 658.741722,
+        "current_price": 658.14,
+        "market_value": 797.8227587536222,
+        "unrealized_pnl": -0.7294306774284244
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:35:00",
+    "cash": 7777.728335517572,
+    "total_equity": 9971.56393117662,
+    "portfolio_value": 9971.56393117662,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01116027478382847,
+        "entry_price": 107232.04965216434,
+        "current_price": 107222.95112,
+        "market_value": 1196.6375976322086,
+        "unrealized_pnl": -0.10154211908351805
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.40089773244303256,
+        "entry_price": 2488.5438212787244,
+        "current_price": 2487.412418,
+        "market_value": 997.1979980268407,
+        "unrealized_pnl": -0.4535770089192723
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:40:00",
+    "cash": 9969.758741965332,
+    "total_equity": 9969.758741965332,
+    "portfolio_value": 9969.758741965332,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:45:00",
+    "cash": 9969.758741965332,
+    "total_equity": 9969.758741965332,
+    "portfolio_value": 9969.758741965332,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:50:00",
+    "cash": 3485.5268353510455,
+    "total_equity": 9967.166086264966,
+    "portfolio_value": 9967.166086264966,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.018626724563425033,
+        "entry_price": 107069.30957999999,
+        "current_price": 107069.30957999999,
+        "market_value": 1994.350538742745,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228624262573702,
+        "entry_price": 2483.066514,
+        "current_price": 2483.066514,
+        "market_value": 1794.9154848684702,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.764062492131103,
+        "entry_price": 153.190632,
+        "current_price": 153.190632,
+        "market_value": 1495.7629040570587,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.9313599999999,
+        "market_value": 1196.610323245647,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T02:55:00",
+    "cash": 3485.5268353510455,
+    "total_equity": 9967.164585609193,
+    "portfolio_value": 9967.164585609193,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.018626724563425033,
+        "entry_price": 107069.30957999999,
+        "current_price": 107050.1,
+        "market_value": 1993.9927271871063,
+        "unrealized_pnl": -0.3578115556387175
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228624262573702,
+        "entry_price": 2483.066514,
+        "current_price": 2482.39,
+        "market_value": 1794.4264583170332,
+        "unrealized_pnl": -0.489026551437241
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.764062492131103,
+        "entry_price": 153.190632,
+        "current_price": 153.27,
+        "market_value": 1496.5378581689342,
+        "unrealized_pnl": 0.7749541118756228
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.97,
+        "market_value": 1196.6807065850728,
+        "unrealized_pnl": 0.07038333942579923
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:00:00",
+    "cash": 3485.5268353510455,
+    "total_equity": 9968.753217483361,
+    "portfolio_value": 9968.753217483361,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.018626724563425033,
+        "entry_price": 107069.30957999999,
+        "current_price": 107062.6,
+        "market_value": 1994.225561244149,
+        "unrealized_pnl": -0.1249774985959046
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228624262573702,
+        "entry_price": 2483.066514,
+        "current_price": 2484.19,
+        "market_value": 1795.7276106842965,
+        "unrealized_pnl": 0.8121258158261568
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.764062492131103,
+        "entry_price": 153.190632,
+        "current_price": 153.27,
+        "market_value": 1496.5378581689342,
+        "unrealized_pnl": 0.7749541118756228
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 657.0,
+        "market_value": 1196.7353520349373,
+        "unrealized_pnl": 0.12502878929035854
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:05:00",
+    "cash": 3485.5268353510455,
+    "total_equity": 9966.788837243963,
+    "portfolio_value": 9966.788837243963,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.018626724563425033,
+        "entry_price": 107069.30957999999,
+        "current_price": 107074.7,
+        "market_value": 1994.4509446113664,
+        "unrealized_pnl": 0.10040586862137567
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228624262573702,
+        "entry_price": 2483.066514,
+        "current_price": 2481.58,
+        "market_value": 1793.8409397517646,
+        "unrealized_pnl": -1.0745451167056714
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.764062492131103,
+        "entry_price": 153.190632,
+        "current_price": 153.28,
+        "market_value": 1496.6354987938555,
+        "unrealized_pnl": 0.8725947367968451
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.78,
+        "market_value": 1196.33461873593,
+        "unrealized_pnl": -0.27570450971682386
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:10:00",
+    "cash": 3485.5268353510455,
+    "total_equity": 9966.998406495622,
+    "portfolio_value": 9966.998406495622,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.018626724563425033,
+        "entry_price": 107069.30957999999,
+        "current_price": 107059.1,
+        "market_value": 1994.160367708177,
+        "unrealized_pnl": -0.1901710345678922
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228624262573702,
+        "entry_price": 2483.066514,
+        "current_price": 2482.54,
+        "market_value": 1794.5348876809717,
+        "unrealized_pnl": -0.38059718749856974
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.764062492131103,
+        "entry_price": 153.190632,
+        "current_price": 153.29,
+        "market_value": 1496.7331394187768,
+        "unrealized_pnl": 0.9702353617180673
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.62,
+        "market_value": 1196.0431763366523,
+        "unrealized_pnl": -0.5671469089946806
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:15:00",
+    "cash": 2992.077155941217,
+    "total_equity": 9973.107047379473,
+    "portfolio_value": 9973.107047379473,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.020479529411803102,
+        "entry_price": 107076.39488121147,
+        "current_price": 107147.62524,
+        "market_value": 2194.332942507436,
+        "unrealized_pnl": 1.4587642278228923
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7623213226146607,
+        "entry_price": 2483.2166523762994,
+        "current_price": 2485.9670939999996,
+        "market_value": 1895.1057230746042,
+        "unrealized_pnl": 2.0967202963535714
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.044900995169932,
+        "entry_price": 153.22890859854343,
+        "current_price": 153.520698,
+        "market_value": 1695.6209101193829,
+        "unrealized_pnl": 3.2227850505278544
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.58,
+        "market_value": 1195.9703157368328,
+        "unrealized_pnl": -0.6400075088140931
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:20:00",
+    "cash": 2693.732607832234,
+    "total_equity": 9974.08436508946,
+    "portfolio_value": 9974.08436508946,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.020479529411803102,
+        "entry_price": 107076.39488121147,
+        "current_price": 107145.0,
+        "market_value": 2194.279178827643,
+        "unrealized_pnl": 1.4050005480299743
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7623213226146607,
+        "entry_price": 2483.2166523762994,
+        "current_price": 2486.0,
+        "market_value": 1895.1308080200465,
+        "unrealized_pnl": 2.1218052417958084
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 12.985957077982277,
+        "entry_price": 153.29046377719376,
+        "current_price": 153.640722,
+        "market_value": 1995.1718213222075,
+        "unrealized_pnl": 4.54843824757227
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.47,
+        "market_value": 1195.7699490873292,
+        "unrealized_pnl": -0.8403741583176843
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:25:00",
+    "cash": 1896.2650006119811,
+    "total_equity": 9975.983498319818,
+    "portfolio_value": 9975.983498319818,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02326952102271206,
+        "entry_price": 107090.06803015279,
+        "current_price": 107190.4338,
+        "market_value": 2494.270052742725,
+        "unrealized_pnl": 2.3354633914203067
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8825804923687562,
+        "entry_price": 2483.7290723582023,
+        "current_price": 2486.977296,
+        "market_value": 2194.957646413598,
+        "unrealized_pnl": 2.866818821101668
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.280723255450415,
+        "entry_price": 153.3276610534528,
+        "current_price": 153.70073399999998,
+        "market_value": 2194.957646413598,
+        "unrealized_pnl": 5.327751503735758
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.34,
+        "market_value": 1195.533152137916,
+        "unrealized_pnl": -1.0771711077309816
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:30:00",
+    "cash": 1896.2650006119811,
+    "total_equity": 9968.65818069502,
+    "portfolio_value": 9968.65818069502,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02326952102271206,
+        "entry_price": 107090.06803015279,
+        "current_price": 107113.1,
+        "market_value": 2492.4705322578593,
+        "unrealized_pnl": 0.5359429065542585
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8825804923687562,
+        "entry_price": 2483.7290723582023,
+        "current_price": 2483.63,
+        "market_value": 2192.003388261814,
+        "unrealized_pnl": -0.08743933068222515
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.280723255450415,
+        "entry_price": 153.3276610534528,
+        "current_price": 153.55,
+        "market_value": 2192.805055874411,
+        "unrealized_pnl": 3.1751609645491023
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.11,
+        "market_value": 1195.114203688954,
+        "unrealized_pnl": -1.4961195566930172
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:35:00",
+    "cash": 1798.7478534769523,
+    "total_equity": 9974.420767042428,
+    "portfolio_value": 9974.420767042428,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0232714763791486,
+        "entry_price": 107090.07429501394,
+        "current_price": 107164.62864,
+        "market_value": 2493.8791240759915,
+        "unrealized_pnl": 1.7349896783059002
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8825804923687562,
+        "entry_price": 2483.7290723582023,
+        "current_price": 2483.71,
+        "market_value": 2192.0739947012034,
+        "unrealized_pnl": -0.016832891292788865
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.912950280506326,
+        "entry_price": 153.3498377397203,
+        "current_price": 153.850764,
+        "market_value": 2294.3687941499124,
+        "unrealized_pnl": 7.470288413751107
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.24,
+        "market_value": 1195.3510006383672,
+        "unrealized_pnl": -1.2593226072797197
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:40:00",
+    "cash": 2194.963570692792,
+    "total_equity": 9969.18847218153,
+    "portfolio_value": 9969.18847218153,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0232714763791486,
+        "entry_price": 107090.07429501394,
+        "current_price": 107105.7,
+        "market_value": 2492.5077676221763,
+        "unrealized_pnl": 0.3636332244905892
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7228818173849151,
+        "entry_price": 2483.7290723582023,
+        "current_price": 2482.0134980000003,
+        "market_value": 1794.2024282081304,
+        "unrealized_pnl": -1.2401575099160556
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.912950280506326,
+        "entry_price": 153.3498377397203,
+        "current_price": 153.72,
+        "market_value": 2292.4187171194326,
+        "unrealized_pnl": 5.52021138327099
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.821514995486967,
+        "entry_price": 656.9313599999999,
+        "current_price": 656.1,
+        "market_value": 1195.095988538999,
+        "unrealized_pnl": -1.5143347066478703
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:45:00",
+    "cash": 4485.272546550646,
+    "total_equity": 9963.912571596411,
+    "portfolio_value": 9963.912571596411,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.016753036262621222,
+        "entry_price": 107090.07429501394,
+        "current_price": 107055.68458,
+        "market_value": 1793.5077658884795,
+        "unrealized_pnl": -0.5761321426897171
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.5620893919499586,
+        "entry_price": 2483.7290723582023,
+        "current_price": 2481.723556,
+        "market_value": 1394.9504845799288,
+        "unrealized_pnl": -1.1272794703276738
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.912950280506326,
+        "entry_price": 153.3498377397203,
+        "current_price": 153.57,
+        "market_value": 2290.1817745773565,
+        "unrealized_pnl": 3.283268841194956
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:50:00",
+    "cash": 3488.866952018203,
+    "total_equity": 9970.03257332882,
+    "portfolio_value": 9970.03257332882,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.020470630730942803,
+        "entry_price": 107104.19508620343,
+        "current_price": 107167.82927999999,
+        "market_value": 2193.7930594276,
+        "unrealized_pnl": 1.3026320830706846
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8025786636205159,
+        "entry_price": 2484.090989161096,
+        "current_price": 2484.936888,
+        "market_value": 1994.3573267523636,
+        "unrealized_pnl": 0.6789003596859626
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.912950280506326,
+        "entry_price": 153.3498377397203,
+        "current_price": 153.76,
+        "market_value": 2293.0152351306524,
+        "unrealized_pnl": 6.116729394491124
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T03:55:00",
+    "cash": 2791.3313287755245,
+    "total_equity": 9971.551912686196,
+    "portfolio_value": 9971.551912686196,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023263159854064627,
+        "entry_price": 107112.19398246075,
+        "current_price": 107170.82987999999,
+        "market_value": 2493.1321471912056,
+        "unrealized_pnl": 1.364056257641799
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8829306485417003,
+        "entry_price": 2484.160689093276,
+        "current_price": 2484.8568720000003,
+        "market_value": 2193.956289528261,
+        "unrealized_pnl": 0.6146812253379231
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 16.201713490198976,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.88076999999998,
+        "market_value": 2493.1321471912056,
+        "unrealized_pnl": 7.917766399867543
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:00:00",
+    "cash": 3189.710447332571,
+    "total_equity": 9963.413026416763,
+    "portfolio_value": 9963.413026416763,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023263159854064627,
+        "entry_price": 107112.19398246075,
+        "current_price": 107155.1,
+        "market_value": 2492.7662204782805,
+        "unrealized_pnl": 0.9981295447169077
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7223787484199993,
+        "entry_price": 2484.160689093276,
+        "current_price": 2482.30344,
+        "market_value": 1793.163252185859,
+        "unrealized_pnl": -1.341637275504636
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 16.201713490198976,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.55,
+        "market_value": 2487.773106420053,
+        "unrealized_pnl": 2.5587256287148703
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:05:00",
+    "cash": 4279.047971699178,
+    "total_equity": 9958.0461325707,
+    "portfolio_value": 9958.0461325707,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023263159854064627,
+        "entry_price": 107112.19398246075,
+        "current_price": 107150.0,
+        "market_value": 2492.647578363025,
+        "unrealized_pnl": 0.8794874294610427
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.5618219494615625,
+        "entry_price": 2484.160689093276,
+        "current_price": 2481.263648,
+        "market_value": 1394.0283798474682,
+        "unrealized_pnl": -1.627621274694396
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.691650288976664,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.29933400000002,
+        "market_value": 1792.3222026610304,
+        "unrealized_pnl": -1.0842448067161363
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:10:00",
+    "cash": 4876.809430528502,
+    "total_equity": 9958.160989277752,
+    "portfolio_value": 9958.160989277752,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023263159854064627,
+        "entry_price": 107112.19398246075,
+        "current_price": 107144.5,
+        "market_value": 2492.5196309838275,
+        "unrealized_pnl": 0.7515400502636873
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.48142108758299706,
+        "entry_price": 2484.160689093276,
+        "current_price": 2481.913518,
+        "market_value": 1194.8455051225023,
+        "unrealized_pnl": -1.0818355517099745
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.092639074592796,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.309332,
+        "market_value": 1393.98642264292,
+        "unrealized_pnl": -0.7523129354576382
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:15:00",
+    "cash": 7164.643395033894,
+    "total_equity": 9950.870324508034,
+    "portfolio_value": 9950.870324508034,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.011157014822448436,
+        "entry_price": 107112.19398246075,
+        "current_price": 107026.5904,
+        "market_value": 1194.0972554889174,
+        "unrealized_pnl": -0.9550804383693124
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.3212096359205647,
+        "entry_price": 2484.160689093276,
+        "current_price": 2478.334234,
+        "market_value": 796.0648369926115,
+        "unrealized_pnl": -1.8715135192186567
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.1996609534968545,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.099374,
+        "market_value": 796.0648369926116,
+        "unrealized_pnl": -1.5219234871827658
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:20:00",
+    "cash": 7164.643395033894,
+    "total_equity": 9952.847466902984,
+    "portfolio_value": 9952.847466902984,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.011157014822448436,
+        "entry_price": 107112.19398246075,
+        "current_price": 107113.5,
+        "market_value": 1195.0669071843306,
+        "unrealized_pnl": 0.014571257043741443
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.3212096359205647,
+        "entry_price": 2484.160689093276,
+        "current_price": 2479.68,
+        "market_value": 796.4971099995057,
+        "unrealized_pnl": -1.4392405123244103
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 5.1996609534968545,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.21,
+        "market_value": 796.6400546852532,
+        "unrealized_pnl": -0.9467057945412418
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:25:00",
+    "cash": 8356.891883643526,
+    "total_equity": 9948.498749395156,
+    "portfolio_value": 9948.498749395156,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007436421917181791,
+        "entry_price": 107112.19398246075,
+        "current_price": 107014.29286,
+        "market_value": 795.8034328758149,
+        "unrealized_pnl": -0.7280340527838418
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.16072844611121778,
+        "entry_price": 2484.160689093276,
+        "current_price": 2475.614778,
+        "market_value": 397.9017164379074,
+        "unrealized_pnl": -1.3735710106268157
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 2.6018652765458126,
+        "entry_price": 153.39207067787845,
+        "current_price": 152.92940800000002,
+        "market_value": 397.90171643790745,
+        "unrealized_pnl": -1.20378595632558
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:30:00",
+    "cash": 8356.891883643526,
+    "total_equity": 9949.43287106615,
+    "portfolio_value": 9949.43287106615,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007436421917181791,
+        "entry_price": 107112.19398246075,
+        "current_price": 107058.9,
+        "market_value": 796.1351503893736,
+        "unrealized_pnl": -0.39631653922509885
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.16072844611121778,
+        "entry_price": 2484.160689093276,
+        "current_price": 2478.22,
+        "market_value": 398.3204497217421,
+        "unrealized_pnl": -0.9548377267921072
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 2.6018652765458126,
+        "entry_price": 153.39207067787845,
+        "current_price": 153.0,
+        "market_value": 398.08538731150935,
+        "unrealized_pnl": -1.020115082723719
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:35:00",
+    "cash": 8356.891883643526,
+    "total_equity": 9948.382270998938,
+    "portfolio_value": 9948.382270998938,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007436421917181791,
+        "entry_price": 107112.19398246075,
+        "current_price": 107042.2,
+        "market_value": 796.0109621433567,
+        "unrealized_pnl": -0.520504785242013
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.16072844611121778,
+        "entry_price": 2484.160689093276,
+        "current_price": 2475.37,
+        "market_value": 397.86237365032514,
+        "unrealized_pnl": -1.4129137982090634
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 2.6018652765458126,
+        "entry_price": 153.39207067787845,
+        "current_price": 152.82,
+        "market_value": 397.61705156173105,
+        "unrealized_pnl": -1.4884508325019832
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:40:00",
+    "cash": 3976.403781392023,
+    "total_equity": 9946.143763009715,
+    "portfolio_value": 9946.143763009715,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01673424188513052,
+        "entry_price": 107061.74735279639,
+        "current_price": 107021.4,
+        "market_value": 1790.9219944853076,
+        "unrealized_pnl": -0.6751823611195589
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.643395440682383,
+        "entry_price": 2476.736885709035,
+        "current_price": 2474.264754,
+        "market_value": 1591.9306617647178,
+        "unrealized_pnl": -1.59055827035962
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 10.421085178398865,
+        "entry_price": 152.9182207625151,
+        "current_price": 152.76054599999998,
+        "market_value": 1591.9306617647178,
+        "unrealized_pnl": -1.643142130653818
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.5210595147640433,
+        "entry_price": 654.120798,
+        "current_price": 654.120798,
+        "market_value": 994.9566636029489,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:45:00",
+    "cash": 3180.8512886316344,
+    "total_equity": 9942.5261978201,
+    "portfolio_value": 9942.5261978201,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01859792546367845,
+        "entry_price": 107048.82386362302,
+        "current_price": 106932.78227999998,
+        "market_value": 1988.7279144671957,
+        "unrealized_pnl": -2.158132722908482
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7235905120642119,
+        "entry_price": 2476.386413389655,
+        "current_price": 2473.574616,
+        "market_value": 1789.8551230204762,
+        "unrealized_pnl": -2.0345899130013567
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.72594996118053,
+        "entry_price": 152.88731841885615,
+        "current_price": 152.640522,
+        "market_value": 1789.855123020476,
+        "unrealized_pnl": -2.8939224581057608
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.8244072564275011,
+        "entry_price": 654.1074935841075,
+        "current_price": 654.0407819999999,
+        "market_value": 1193.2367486803173,
+        "unrealized_pnl": -0.12170909813361627
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:50:00",
+    "cash": 6156.653963807621,
+    "total_equity": 9930.426971157282,
+    "portfolio_value": 9930.426971157282,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01115530100327686,
+        "entry_price": 107048.82386362302,
+        "current_price": 106829.72978000001,
+        "market_value": 1191.71779179463,
+        "unrealized_pnl": -2.4440604508518406
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.40251438333719525,
+        "entry_price": 2476.386413389655,
+        "current_price": 2467.236454,
+        "market_value": 993.0981598288582,
+        "unrealized_pnl": -3.6829902612874115
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.513848902830984,
+        "entry_price": 152.88731841885615,
+        "current_price": 152.45950200000001,
+        "market_value": 993.0981598288582,
+        "unrealized_pnl": -2.786731510579142
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.9127888432206366,
+        "entry_price": 654.1074935841075,
+        "current_price": 652.789416,
+        "market_value": 595.8588958973148,
+        "unrealized_pnl": -1.2031265132725613
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T04:55:00",
+    "cash": 7344.887222205165,
+    "total_equity": 9926.208276755517,
+    "portfolio_value": 9926.208276755517,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01115530100327686,
+        "entry_price": 107048.82386362302,
+        "current_price": 106836.3,
+        "market_value": 1191.7910845763877,
+        "unrealized_pnl": -2.3707676690941564
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.24213272302116703,
+        "entry_price": 2476.386413389655,
+        "current_price": 2459.4480120000003,
+        "market_value": 595.512844274556,
+        "unrealized_pnl": -4.101341252102612
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 3.9073207207339915,
+        "entry_price": 152.88731841885615,
+        "current_price": 152.409512,
+        "market_value": 595.512844274556,
+        "unrealized_pnl": -1.8669429208963289
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.3042679880203156,
+        "entry_price": 654.1074935841075,
+        "current_price": 652.399494,
+        "market_value": 198.50428142485197,
+        "unrealized_pnl": -0.5196895969959198
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:00:00",
+    "cash": 3969.6651446044093,
+    "total_equity": 9928.39065119484,
+    "portfolio_value": 9928.39065119484,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.016724216920320674,
+        "entry_price": 106995.26302086937,
+        "current_price": 106887.97332,
+        "market_value": 1787.6176519771288,
+        "unrealized_pnl": -1.7943362306556443
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6445454938645973,
+        "entry_price": 2469.460374251615,
+        "current_price": 2465.29296,
+        "market_value": 1588.993468424115,
+        "unrealized_pnl": -2.686088076945487
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 10.40322004634575,
+        "entry_price": 152.79566940672186,
+        "current_price": 152.740542,
+        "market_value": 1588.993468424115,
+        "unrealized_pnl": -0.5735025427118206
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.5203686122655908,
+        "entry_price": 653.3901061156308,
+        "current_price": 653.2106160000001,
+        "market_value": 993.1209177650719,
+        "unrealized_pnl": -0.27289113801692294
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:05:00",
+    "cash": 6147.691714367541,
+    "total_equity": 9915.679374729292,
+    "portfolio_value": 9915.679374729292,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.011143007030451894,
+        "entry_price": 106995.26302086937,
+        "current_price": 106783.639,
+        "market_value": 1189.890840114237,
+        "unrealized_pnl": -2.3581279523599776
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4033175771464389,
+        "entry_price": 2469.460374251615,
+        "current_price": 2458.548192,
+        "market_value": 991.5757000951979,
+        "unrealized_pnl": -4.401074907101703
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.510266869542988,
+        "entry_price": 152.79566940672186,
+        "current_price": 152.30953200000002,
+        "market_value": 991.5757000951977,
+        "unrealized_pnl": -3.1648842530267256
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.9119621660108004,
+        "entry_price": 653.3901061156308,
+        "current_price": 652.379498,
+        "market_value": 594.9454200571187,
+        "unrealized_pnl": -0.9216363661187728
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:10:00",
+    "cash": 7732.007168746236,
+    "total_equity": 9912.661725462833,
+    "portfolio_value": 9912.661725462833,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007430031543519943,
+        "entry_price": 106995.26302086937,
+        "current_price": 106724.35086,
+        "market_value": 792.9652933514898,
+        "unrealized_pnl": -2.0128859007825506
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.24198608664223284,
+        "entry_price": 2469.460374251615,
+        "current_price": 2457.678366,
+        "market_value": 594.7239700136173,
+        "unrealized_pnl": -2.8510820695948156
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 3.9093253062653623,
+        "entry_price": 152.79566940672186,
+        "current_price": 152.129568,
+        "market_value": 594.7239700136173,
+        "unrealized_pnl": -2.604007085836686
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.3039767274276459,
+        "entry_price": 653.3901061156308,
+        "current_price": 652.159542,
+        "market_value": 198.2413233378724,
+        "unrealized_pnl": -0.37406285275935836
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:15:00",
+    "cash": 8721.333183727458,
+    "total_equity": 9911.10218584694,
+    "portfolio_value": 9911.10218584694,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007430031543519943,
+        "entry_price": 106995.26302086937,
+        "current_price": 106779.8,
+        "market_value": 793.3772822107508,
+        "unrealized_pnl": -1.6008970415215198
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.08074601619346897,
+        "entry_price": 2469.460374251615,
+        "current_price": 2454.5589900000004,
+        "market_value": 198.19585995436486,
+        "unrealized_pnl": -1.2032274140859818
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 1.3046101155365322,
+        "entry_price": 152.79566940672186,
+        "current_price": 151.91961,
+        "market_value": 198.19585995436492,
+        "unrealized_pnl": -1.1429159638202593
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:20:00",
+    "cash": 8721.333183727458,
+    "total_equity": 9910.40278939565,
+    "portfolio_value": 9910.40278939565,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.007430031543519943,
+        "entry_price": 106995.26302086937,
+        "current_price": 106719.1,
+        "market_value": 792.9262792960592,
+        "unrealized_pnl": -2.0518999562131586
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.08074601619346897,
+        "entry_price": 2469.460374251615,
+        "current_price": 2453.9,
+        "market_value": 198.1426491371535,
+        "unrealized_pnl": -1.2564382312973448
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 1.3046101155365322,
+        "entry_price": 152.79566940672186,
+        "current_price": 151.77,
+        "market_value": 198.0006772349795,
+        "unrealized_pnl": -1.338098683205674
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:25:00",
+    "cash": 1977.9537598401384,
+    "total_equity": 9907.530958788677,
+    "portfolio_value": 9907.530958788677,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023218607286914612,
+        "entry_price": 106811.10468887743,
+        "current_price": 106724.44062000001,
+        "market_value": 2477.992874671418,
+        "unrealized_pnl": -2.0122189811509457
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8076699797296231,
+        "entry_price": 2455.960362363674,
+        "current_price": 2454.4607939999996,
+        "market_value": 1982.3942997371341,
+        "unrealized_pnl": -1.211156349892063
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.07904117828364,
+        "entry_price": 151.69253552911366,
+        "current_price": 151.57030799999998,
+        "market_value": 1982.3942997371341,
+        "unrealized_pnl": -1.5986188863975854
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.2808500838043777,
+        "entry_price": 651.860346,
+        "current_price": 651.860346,
+        "market_value": 1486.7957248028508,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:30:00",
+    "cash": 1977.9537598401384,
+    "total_equity": 9904.361910913507,
+    "portfolio_value": 9904.361910913507,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023218607286914612,
+        "entry_price": 106811.10468887743,
+        "current_price": 106782.6,
+        "market_value": 2479.3432544756884,
+        "unrealized_pnl": -0.6618391768805717
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8076699797296231,
+        "entry_price": 2455.960362363674,
+        "current_price": 2454.23,
+        "market_value": 1982.207894351833,
+        "unrealized_pnl": -1.3975617351934626
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.07904117828364,
+        "entry_price": 151.69253552911366,
+        "current_price": 151.26,
+        "market_value": 1978.3357686271834,
+        "unrealized_pnl": -5.657149996348321
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.2808500838043777,
+        "entry_price": 651.860346,
+        "current_price": 651.74,
+        "market_value": 1486.521233618665,
+        "unrealized_pnl": -0.27449118418561397
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:35:00",
+    "cash": 1977.9537598401384,
+    "total_equity": 9901.935754455508,
+    "portfolio_value": 9901.935754455508,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023218607286914612,
+        "entry_price": 106811.10468887743,
+        "current_price": 106749.5,
+        "market_value": 2478.5747185744913,
+        "unrealized_pnl": -1.4303750780775806
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8076699797296231,
+        "entry_price": 2455.960362363674,
+        "current_price": 2453.17,
+        "market_value": 1981.3517641733195,
+        "unrealized_pnl": -2.253691913706819
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.07904117828364,
+        "entry_price": 151.69253552911366,
+        "current_price": 151.19,
+        "market_value": 1977.4202357447036,
+        "unrealized_pnl": -6.572682878828087
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.2808500838043777,
+        "entry_price": 651.860346,
+        "current_price": 651.79,
+        "market_value": 1486.6352761228552,
+        "unrealized_pnl": -0.1604486799954988
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:40:00",
+    "cash": 1977.9537598401384,
+    "total_equity": 9905.411307818094,
+    "portfolio_value": 9905.411307818094,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.023218607286914612,
+        "entry_price": 106811.10468887743,
+        "current_price": 106790.3,
+        "market_value": 2479.5220377517976,
+        "unrealized_pnl": -0.48305590077139676
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8076699797296231,
+        "entry_price": 2455.960362363674,
+        "current_price": 2454.44,
+        "market_value": 1982.377505047576,
+        "unrealized_pnl": -1.2279510394502124
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.07904117828364,
+        "entry_price": 151.69253552911366,
+        "current_price": 151.27,
+        "market_value": 1978.4665590389664,
+        "unrealized_pnl": -5.526359584565232
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.2808500838043777,
+        "entry_price": 651.860346,
+        "current_price": 651.99,
+        "market_value": 1487.0914461396162,
+        "unrealized_pnl": 0.29572133676548046
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:45:00",
+    "cash": 990.4827387260541,
+    "total_equity": 9911.941178314552,
+    "portfolio_value": 9911.941178314552,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.025967944402620523,
+        "entry_price": 106818.85128582105,
+        "current_price": 106884.27257999999,
+        "market_value": 2775.5648478719772,
+        "unrealized_pnl": 1.6988565299863168
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8874419001606187,
+        "entry_price": 2456.0898952421057,
+        "current_price": 2457.401382,
+        "market_value": 2180.8009518994104,
+        "unrealized_pnl": 1.1638683004611823
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.408966950327954,
+        "entry_price": 151.66094438665533,
+        "current_price": 151.35026399999998,
+        "market_value": 2180.8009518994104,
+        "unrealized_pnl": -4.476583423432036
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.734293182314597,
+        "entry_price": 651.9764541236805,
+        "current_price": 652.560486,
+        "market_value": 1784.2916879176998,
+        "unrealized_pnl": 1.5969143776748107
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:50:00",
+    "cash": 197.76213924834377,
+    "total_equity": 9913.344804561888,
+    "portfolio_value": 9913.344804561888,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027822761932798517,
+        "entry_price": 106824.0327765052,
+        "current_price": 106896.57504,
+        "market_value": 2974.157958769452,
+        "unrealized_pnl": 2.018326127281881
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.96787014382509,
+        "entry_price": 2456.2745118638104,
+        "current_price": 2458.311564,
+        "market_value": 2379.326367015562,
+        "unrealized_pnl": 1.9716019440331185
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 15.710279995351888,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.45028399999998,
+        "market_value": 2379.326367015562,
+        "unrealized_pnl": -3.0353985490603046
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0398937272487974,
+        "entry_price": 652.0039963179184,
+        "current_price": 652.250424,
+        "market_value": 1982.7719725129682,
+        "unrealized_pnl": 0.7491139649800218
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T05:55:00",
+    "cash": 0.7315212528100119,
+    "total_equity": 9915.219142798687,
+    "portfolio_value": 9915.219142798687,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027822761932798517,
+        "entry_price": 106824.0327765052,
+        "current_price": 106891.1,
+        "market_value": 2974.0056280349595,
+        "unrealized_pnl": 1.8659953927896031
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0479165079295443,
+        "entry_price": 2456.595141743143,
+        "current_price": 2460.4719959999998,
+        "market_value": 2578.3692219067552,
+        "unrealized_pnl": 4.062619574597228
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 15.710279995351888,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.43,
+        "market_value": 2379.0076996961366,
+        "unrealized_pnl": -3.354065868485635
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0398937272487974,
+        "entry_price": 652.0039963179184,
+        "current_price": 652.36,
+        "market_value": 1983.1050719080256,
+        "unrealized_pnl": 1.0822133600372215
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:00:00",
+    "cash": 0.7315212528100119,
+    "total_equity": 9904.501737912376,
+    "portfolio_value": 9904.501737912376,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027822761932798517,
+        "entry_price": 106824.0327765052,
+        "current_price": 106834.2,
+        "market_value": 2972.422512880983,
+        "unrealized_pnl": 0.28288023881312463
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0479165079295443,
+        "entry_price": 2456.595141743143,
+        "current_price": 2456.77,
+        "market_value": 2574.4898391860665,
+        "unrealized_pnl": 0.1832368539083167
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 15.710279995351888,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.2,
+        "market_value": 2375.394335297205,
+        "unrealized_pnl": -6.967430267416855
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0398937272487974,
+        "entry_price": 652.0039963179184,
+        "current_price": 651.82,
+        "market_value": 1981.4635292953112,
+        "unrealized_pnl": -0.5593292526770186
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:05:00",
+    "cash": 988.2801186244426,
+    "total_equity": 9901.56474688579,
+    "portfolio_value": 9901.56474688579,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.02226442121419406,
+        "entry_price": 106824.0327765052,
+        "current_price": 106728.65000000001,
+        "market_value": 2376.2516192222934,
+        "unrealized_pnl": -2.123642312691048
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 1.0479165079295443,
+        "entry_price": 2456.595141743143,
+        "current_price": 2457.02,
+        "market_value": 2574.7518183130487,
+        "unrealized_pnl": 0.4452159808907028
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.099244734431307,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.16976,
+        "market_value": 1980.2096826852444,
+        "unrealized_pnl": -6.205570404829709
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0398937272487974,
+        "entry_price": 652.0039963179184,
+        "current_price": 652.02,
+        "market_value": 1982.0715080407608,
+        "unrealized_pnl": 0.04864949277253351
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:10:00",
+    "cash": 4552.2852322162435,
+    "total_equity": 9897.714415480936,
+    "portfolio_value": 9897.714415480936,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.014842460645429396,
+        "entry_price": 106824.0327765052,
+        "current_price": 106709.45384,
+        "market_value": 1583.8308691154648,
+        "unrealized_pnl": -1.7006333558736466
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6446674203316618,
+        "entry_price": 2456.595141743143,
+        "current_price": 2456.818538,
+        "market_value": 1583.8308691154648,
+        "unrealized_pnl": 0.14401628861980692
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.864116851941994,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.04978400000002,
+        "market_value": 1187.8731518365983,
+        "unrealized_pnl": -4.669012500517045
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.5183601884116937,
+        "entry_price": 652.0039963179184,
+        "current_price": 651.9495840000001,
+        "market_value": 989.8942931971654,
+        "unrealized_pnl": -0.082617497286464
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:15:00",
+    "cash": 4552.2852322162435,
+    "total_equity": 9899.493592342867,
+    "portfolio_value": 9899.493592342867,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.014842460645429396,
+        "entry_price": 106824.0327765052,
+        "current_price": 106737.0,
+        "market_value": 1584.2397219111974,
+        "unrealized_pnl": -1.2917805601409742
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6446674203316618,
+        "entry_price": 2456.595141743143,
+        "current_price": 2457.99,
+        "market_value": 1584.5860725010211,
+        "unrealized_pnl": 0.8992196741762422
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.864116851941994,
+        "entry_price": 151.64349497714096,
+        "current_price": 151.07,
+        "market_value": 1188.032132822877,
+        "unrealized_pnl": -4.510031514238371
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.5183601884116937,
+        "entry_price": 652.0039963179184,
+        "current_price": 652.25,
+        "market_value": 990.3504328915272,
+        "unrealized_pnl": 0.37352219707531314
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:20:00",
+    "cash": 3762.005120868849,
+    "total_equity": 9902.01451405478,
+    "portfolio_value": 9902.01451405478,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01669247264244073,
+        "entry_price": 106820.22256939307,
+        "current_price": 106789.65366,
+        "market_value": 1782.5833722152704,
+        "unrealized_pnl": -0.5102706837530787
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7249392612540033,
+        "entry_price": 2456.8549728192875,
+        "current_price": 2458.9416899999997,
+        "market_value": 1782.5833722152702,
+        "unrealized_pnl": 1.5127432114315278
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.171473459345517,
+        "entry_price": 151.5760326754319,
+        "current_price": 151.17022799999998,
+        "market_value": 1386.4537339452104,
+        "unrealized_pnl": -3.7218268104020784
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.8207819853701168,
+        "entry_price": 652.1163614912593,
+        "current_price": 652.6805099999999,
+        "market_value": 1188.3889148101803,
+        "unrealized_pnl": 1.0271914417882506
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:25:00",
+    "cash": 3762.005120868849,
+    "total_equity": 9897.319613566633,
+    "portfolio_value": 9897.319613566633,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01669247264244073,
+        "entry_price": 106820.22256939307,
+        "current_price": 106720.1,
+        "market_value": 1781.422349648539,
+        "unrealized_pnl": -1.671293250484544
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7249392612540033,
+        "entry_price": 2456.8549728192875,
+        "current_price": 2456.42,
+        "market_value": 1780.755300129559,
+        "unrealized_pnl": -0.3153288742797755
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.171473459345517,
+        "entry_price": 151.5760326754319,
+        "current_price": 151.03,
+        "market_value": 1385.1676365649535,
+        "unrealized_pnl": -5.00792419065899
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.8207819853701168,
+        "entry_price": 652.1163614912593,
+        "current_price": 652.45,
+        "market_value": 1187.9692063547327,
+        "unrealized_pnl": 0.6074829863408263
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:30:00",
+    "cash": 3564.606698541892,
+    "total_equity": 9901.29910432779,
+    "portfolio_value": 9901.29910432779,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01669247264244073,
+        "entry_price": 106820.22256939307,
+        "current_price": 106732.1,
+        "market_value": 1781.6226593202482,
+        "unrealized_pnl": -1.4709835787752552
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7249392612540033,
+        "entry_price": 2456.8549728192875,
+        "current_price": 2458.64,
+        "market_value": 1782.3646652895427,
+        "unrealized_pnl": 1.294036285703967
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 9.171473459345517,
+        "entry_price": 151.5760326754319,
+        "current_price": 151.15,
+        "market_value": 1386.268213380075,
+        "unrealized_pnl": -3.9073473755374866
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.122918501981559,
+        "entry_price": 652.2535917441289,
+        "current_price": 653.08059,
+        "market_value": 1386.4368677960326,
+        "unrealized_pnl": 1.755649898495245
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:35:00",
+    "cash": 1979.7709013344231,
+    "total_equity": 9904.240915417124,
+    "portfolio_value": 9904.240915417124,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.020407146598583708,
+        "entry_price": 106814.2758337005,
+        "current_price": 106787.55324,
+        "market_value": 2179.2292538727424,
+        "unrealized_pnl": -0.5453318871407633
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.8055576899686945,
+        "entry_price": 2457.10084303707,
+        "current_price": 2459.311764,
+        "market_value": 1981.1175035206752,
+        "unrealized_pnl": 1.7810243836014388
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.78221562011859,
+        "entry_price": 151.5215735561623,
+        "current_price": 151.33026,
+        "market_value": 1783.0057531686075,
+        "unrealized_pnl": -2.254097569755879
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0323816335963887,
+        "entry_price": 652.5736171718953,
+        "current_price": 653.320638,
+        "market_value": 1981.117503520675,
+        "unrealized_pnl": 2.2652522390587286
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:40:00",
+    "cash": 395.267158357626,
+    "total_equity": 9906.387013138057,
+    "portfolio_value": 9906.387013138057,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0241195276080804,
+        "entry_price": 106811.84081903777,
+        "current_price": 106798.45542,
+        "market_value": 2575.928294003034,
+        "unrealized_pnl": -0.3228495016366269
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2460.8220659999997,
+        "market_value": 2377.779963695107,
+        "unrealized_pnl": 2.9976597738765545
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.396484073649578,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.400274,
+        "market_value": 2179.6316333871823,
+        "unrealized_pnl": -1.4291775253287693
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.490672,
+        "market_value": 2377.7799636951077,
+        "unrealized_pnl": 2.780860217745564
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:45:00",
+    "cash": 0.48208223088016666,
+    "total_equity": 9905.278312253728,
+    "portfolio_value": 9905.278312253728,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027812420577594005,
+        "entry_price": 106818.40368596662,
+        "current_price": 106861.26797999999,
+        "market_value": 2972.070528514739,
+        "unrealized_pnl": 1.1921597734176452
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2458.65,
+        "market_value": 2375.681195528981,
+        "unrealized_pnl": 0.8988916077500315
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.396484073649578,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.38,
+        "market_value": 2179.339759069073,
+        "unrealized_pnl": -1.7210518434379491
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.47,
+        "market_value": 2377.7047469100553,
+        "unrealized_pnl": 2.7056434326933014
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:50:00",
+    "cash": 0.48208223088016666,
+    "total_equity": 9903.847930157568,
+    "portfolio_value": 9903.847930157568,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027812420577594005,
+        "entry_price": 106818.40368596662,
+        "current_price": 106851.4,
+        "market_value": 2971.796076104728,
+        "unrealized_pnl": 0.917707363406486
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2458.31,
+        "market_value": 2375.352669058568,
+        "unrealized_pnl": 0.5703651373373256
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 14.396484073649578,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.32,
+        "market_value": 2178.475970024654,
+        "unrealized_pnl": -2.5848408878569566
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.48,
+        "market_value": 2377.7411327387376,
+        "unrealized_pnl": 2.7420292613756874
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T06:55:00",
+    "cash": 196.78586394021139,
+    "total_equity": 9901.119962231927,
+    "portfolio_value": 9901.119962231927,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027812420577594005,
+        "entry_price": 106818.40368596662,
+        "current_price": 106844.7,
+        "market_value": 2971.609732886858,
+        "unrealized_pnl": 0.731364145536687
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2458.15,
+        "market_value": 2375.1980683666093,
+        "unrealized_pnl": 0.41576444537861207
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.09739929212192,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.16976,
+        "market_value": 1979.9307076142406,
+        "unrealized_pnl": -4.319347800762447
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.44,
+        "market_value": 2377.595589424008,
+        "unrealized_pnl": 2.5964859466461427
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:00:00",
+    "cash": 196.78586394021139,
+    "total_equity": 9910.439485395347,
+    "portfolio_value": 9910.439485395347,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027812420577594005,
+        "entry_price": 106818.40368596662,
+        "current_price": 106952.5,
+        "market_value": 2974.6079118251228,
+        "unrealized_pnl": 3.729543083801402
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2461.3,
+        "market_value": 2378.2417694895494,
+        "unrealized_pnl": 3.459465568318642
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.09739929212192,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.32,
+        "market_value": 1981.898460883889,
+        "unrealized_pnl": -2.351594531114094
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.8,
+        "market_value": 2378.905479256575,
+        "unrealized_pnl": 3.906375779212874
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:05:00",
+    "cash": 196.78586394021139,
+    "total_equity": 9913.092790348941,
+    "portfolio_value": 9913.092790348941,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.027812420577594005,
+        "entry_price": 106818.40368596662,
+        "current_price": 106963.9,
+        "market_value": 2974.9249734197074,
+        "unrealized_pnl": 4.046604678385812
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9662543247428388,
+        "entry_price": 2457.719715307107,
+        "current_price": 2461.21,
+        "market_value": 2378.1548066003224,
+        "unrealized_pnl": 3.372502679091646
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 13.09739929212192,
+        "entry_price": 151.49954667783004,
+        "current_price": 151.38,
+        "market_value": 1982.6843048414162,
+        "unrealized_pnl": -1.5657505735867487
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.6385828682419317,
+        "entry_price": 652.7264018655976,
+        "current_price": 654.25,
+        "market_value": 2380.542841547284,
+        "unrealized_pnl": 5.5437380699219085
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:10:00",
+    "cash": 4749.567587397346,
+    "total_equity": 9896.863498352068,
+    "portfolio_value": 9896.863498352068,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.016674816718757264,
+        "entry_price": 106818.40368596662,
+        "current_price": 106853.1251,
+        "market_value": 1781.7562768689415,
+        "unrealized_pnl": 0.5789732152227268
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.6447976494265929,
+        "entry_price": 2457.719715307107,
+        "current_price": 2456.2486519999998,
+        "market_value": 1583.7833572168372,
+        "unrealized_pnl": -0.9485381625804425
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 6.555837708798038,
+        "entry_price": 151.49954667783004,
+        "current_price": 150.989796,
+        "market_value": 989.8645982605233,
+        "unrealized_pnl": -3.3418427158034523
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.2111042808393764,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.859202,
+        "market_value": 791.8916786084185,
+        "unrealized_pnl": 1.371939092110135
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:15:00",
+    "cash": 7508.346481279244,
+    "total_equity": 9879.451908932057,
+    "portfolio_value": 9879.451908932057,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.009267681757694917,
+        "entry_price": 106818.40368596662,
+        "current_price": 106602.77518000001,
+        "market_value": 987.9605948553386,
+        "unrealized_pnl": -1.9983763711857756
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.32273372656146476,
+        "entry_price": 2457.719715307107,
+        "current_price": 2448.980106,
+        "market_value": 790.368475884271,
+        "unrealized_pnl": -2.820566680373904
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.9073024559664302,
+        "entry_price": 652.7264018655976,
+        "current_price": 653.3393060000001,
+        "market_value": 592.7763569132031,
+        "unrealized_pnl": 0.55608942641534
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:20:00",
+    "cash": 7508.346481279244,
+    "total_equity": 9879.292233243834,
+    "portfolio_value": 9879.292233243834,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.009267681757694917,
+        "entry_price": 106818.40368596662,
+        "current_price": 106646.6,
+        "market_value": 988.3667493401867,
+        "unrealized_pnl": -1.5922218863375643
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.32273372656146476,
+        "entry_price": 2457.719715307107,
+        "current_price": 2448.49,
+        "market_value": 790.2103021484808,
+        "unrealized_pnl": -2.9787404161641007
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.9073024559664302,
+        "entry_price": 652.7264018655976,
+        "current_price": 652.89,
+        "market_value": 592.3687004759227,
+        "unrealized_pnl": 0.14843298913480332
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:25:00",
+    "cash": 4545.935738773821,
+    "total_equity": 9885.622315357026,
+    "portfolio_value": 9885.622315357026,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.014802916326739251,
+        "entry_price": 106841.276136652,
+        "current_price": 106879.57164,
+        "market_value": 1582.1293560246534,
+        "unrealized_pnl": 0.5668851317507431
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.5624743952955539,
+        "entry_price": 2459.2040127456294,
+        "current_price": 2461.202142,
+        "market_value": 1384.363186521572,
+        "unrealized_pnl": 1.123896544074529
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.90906496712984,
+        "entry_price": 150.03,
+        "current_price": 150.03,
+        "market_value": 1186.5970170184899,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 1.8136174902459352,
+        "entry_price": 653.4981945023974,
+        "current_price": 654.2708279999999,
+        "market_value": 1186.5970170184899,
+        "unrealized_pnl": 1.4012616248018854
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:30:00",
+    "cash": 3362.8380500124354,
+    "total_equity": 9886.81880814502,
+    "portfolio_value": 9886.81880814502,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01848852347029513,
+        "entry_price": 106866.61561560979,
+        "current_price": 106968.3894,
+        "market_value": 1977.6875780015687,
+        "unrealized_pnl": 1.88164700135923
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7219292853253688,
+        "entry_price": 2460.5952911703603,
+        "current_price": 2465.5030020000004,
+        "market_value": 1779.9188202014116,
+        "unrealized_pnl": 3.543020171825657
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.90906496712984,
+        "entry_price": 150.03,
+        "current_price": 149.73,
+        "market_value": 1184.224297528351,
+        "unrealized_pnl": -2.372719490139042
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.417560018434874,
+        "entry_price": 653.7336868944797,
+        "current_price": 654.4408619999999,
+        "market_value": 1582.1500624012547,
+        "unrealized_pnl": 1.7096382611382532
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:35:00",
+    "cash": 3362.8380500124354,
+    "total_equity": 9883.317780954067,
+    "portfolio_value": 9883.317780954067,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01848852347029513,
+        "entry_price": 106866.61561560979,
+        "current_price": 106923.7,
+        "market_value": 1976.8613369807952,
+        "unrealized_pnl": 1.0554059805857687
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7219292853253688,
+        "entry_price": 2460.5952911703603,
+        "current_price": 2462.76,
+        "market_value": 1777.9385667279055,
+        "unrealized_pnl": 1.562766698319484
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.90906496712984,
+        "entry_price": 150.03,
+        "current_price": 149.78,
+        "market_value": 1184.6197507767074,
+        "unrealized_pnl": -1.97726624178246
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.417560018434874,
+        "entry_price": 653.7336868944797,
+        "current_price": 653.99,
+        "market_value": 1581.0600764562232,
+        "unrealized_pnl": 0.6196523161068734
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:40:00",
+    "cash": 3362.8380500124354,
+    "total_equity": 9882.224993814087,
+    "portfolio_value": 9882.224993814087,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01848852347029513,
+        "entry_price": 106866.61561560979,
+        "current_price": 106900.0,
+        "market_value": 1976.4231589745493,
+        "unrealized_pnl": 0.6172279743398279
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7219292853253688,
+        "entry_price": 2460.5952911703603,
+        "current_price": 2461.05,
+        "market_value": 1776.7040676499992,
+        "unrealized_pnl": 0.3282676204130769
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.90906496712984,
+        "entry_price": 150.03,
+        "current_price": 149.89,
+        "market_value": 1185.4897479230917,
+        "unrealized_pnl": -1.1072690953982944
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.417560018434874,
+        "entry_price": 653.7336868944797,
+        "current_price": 653.87,
+        "market_value": 1580.7699692540111,
+        "unrealized_pnl": 0.3295451138946776
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:45:00",
+    "cash": 3362.8380500124354,
+    "total_equity": 9886.638627083674,
+    "portfolio_value": 9886.638627083674,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.01848852347029513,
+        "entry_price": 106866.61561560979,
+        "current_price": 106966.8,
+        "market_value": 1977.658192342365,
+        "unrealized_pnl": 1.8522613421555962
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.7219292853253688,
+        "entry_price": 2460.5952911703603,
+        "current_price": 2463.07,
+        "market_value": 1778.1623648063562,
+        "unrealized_pnl": 1.7865647767703088
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 7.90906496712984,
+        "entry_price": 150.03,
+        "current_price": 150.08,
+        "market_value": 1186.9924702668466,
+        "unrealized_pnl": 0.3954532483565819
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 2.417560018434874,
+        "entry_price": 653.7336868944797,
+        "current_price": 653.96,
+        "market_value": 1580.9875496556704,
+        "unrealized_pnl": 0.5471255155538932
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:50:00",
+    "cash": 987.8667587049449,
+    "total_equity": 9893.267173596963,
+    "portfolio_value": 9893.267173596963,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.025863311876829796,
+        "entry_price": 106939.87067984993,
+        "current_price": 107123.52042,
+        "market_value": 2770.569017966405,
+        "unrealized_pnl": 4.749790505599943
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9632590022371872,
+        "entry_price": 2461.787254873899,
+        "current_price": 2465.352972,
+        "market_value": 2374.7734439712044,
+        "unrealized_pnl": 3.4347091211480376
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.84622098317433,
+        "entry_price": 150.13637501232748,
+        "current_price": 150.350064,
+        "market_value": 1781.0800829784034,
+        "unrealized_pnl": 2.531406969639562
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0244300726770015,
+        "entry_price": 653.8535092507021,
+        "current_price": 654.3308400000001,
+        "market_value": 1978.9778699760036,
+        "unrealized_pnl": 1.4436534727901615
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T07:55:00",
+    "cash": 987.8667587049449,
+    "total_equity": 9886.832538976181,
+    "portfolio_value": 9886.832538976181,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.025863311876829796,
+        "entry_price": 106939.87067984993,
+        "current_price": 107134.9,
+        "market_value": 2770.8633315929724,
+        "unrealized_pnl": 5.044104132167108
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.9632590022371872,
+        "entry_price": 2461.787254873899,
+        "current_price": 2464.02,
+        "market_value": 2373.489446692474,
+        "unrealized_pnl": 2.150711842417781
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 11.84622098317433,
+        "entry_price": 150.13637501232748,
+        "current_price": 149.98,
+        "market_value": 1776.696223056486,
+        "unrealized_pnl": -1.8524529522780233
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 3.0244300726770015,
+        "entry_price": 653.8535092507021,
+        "current_price": 653.98,
+        "market_value": 1977.9167789293056,
+        "unrealized_pnl": 0.38256242609197494
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T08:00:00",
+    "cash": 7499.810219047002,
+    "total_equity": 9868.931839701934,
+    "portfolio_value": 9868.931839701934,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.012919418277967557,
+        "entry_price": 106939.87067984993,
+        "current_price": 106969.80176,
+        "market_value": 1381.9876120487102,
+        "unrealized_pnl": 0.38669214397011
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4013509950736992,
+        "entry_price": 2461.787254873899,
+        "current_price": 2459.5279960000003,
+        "market_value": 987.1340086062214,
+        "unrealized_pnl": -0.906755797168426
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T08:05:00",
+    "cash": 7499.810219047002,
+    "total_equity": 9868.479952874746,
+    "portfolio_value": 9868.479952874746,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.012919418277967557,
+        "entry_price": 106939.87067984993,
+        "current_price": 106962.1,
+        "market_value": 1381.8881097897938,
+        "unrealized_pnl": 0.28718988505363857
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.4013509950736992,
+        "entry_price": 2461.787254873899,
+        "current_price": 2458.65,
+        "market_value": 986.7816240379506,
+        "unrealized_pnl": -1.2591403654392206
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T08:10:00",
+    "cash": 9864.549361916628,
+    "total_equity": 9864.549361916628,
+    "portfolio_value": 9864.549361916628,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  },
+  {
+    "timestamp": "2025-07-01T08:15:00",
+    "cash": 9864.549361916628,
+    "total_equity": 9864.549361916628,
+    "portfolio_value": 9864.549361916628,
+    "positions": {
+      "BTC": {
+        "symbol": "BTC",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "ETH": {
+        "symbol": "ETH",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "SOL": {
+        "symbol": "SOL",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      },
+      "BNB": {
+        "symbol": "BNB",
+        "quantity": 0.0,
+        "entry_price": 0.0,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": 0.0
+      }
+    }
+  }
+]

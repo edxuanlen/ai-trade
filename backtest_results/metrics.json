@@ -1,0 +1,21 @@
+{
+  "initial_capital": 10000.0,
+  "final_equity": 9864.549361916628,
+  "total_return_pct": -1.354506380833718,
+  "annualized_return_pct": -99.99994908927532,
+  "volatility_pct": 17.251615300118488,
+  "max_drawdown_pct": -1.354506380833631,
+  "max_drawdown_duration": 99,
+  "sharpe_ratio": -5.796555705052644,
+  "sortino_ratio": -6.367264180087902,
+  "calmar_ratio": 73.8275954283289,
+  "total_trades": 157,
+  "buy_trades": 84,
+  "sell_trades": 73,
+  "win_rate_pct": 24.65753424657534,
+  "total_fees": 45.53216008430536,
+  "avg_fee_per_trade": 0.29001375849876027,
+  "fee_pct_of_capital": 0.4553216008430536,
+  "time_span_days": 0.34375,
+  "avg_holding_time": "0 days 00:03:06.538461538"
+}

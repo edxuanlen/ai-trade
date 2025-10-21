@@ -1,0 +1,3138 @@
+[
+  {
+    "timestamp": "2025-07-01T00:00:00",
+    "analysis": "技术指标数据不足（RSI、MACD、布林带均为NaN），无法进行可靠的技术分析。所有资产显示小幅波动，缺乏明确的趋势信号。建议等待更多数据点。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "指标数据不足，等待趋势确认后再进场"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "缺乏技术面支持，暂不建议建仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "交易量较大但技术指标缺失，观望为宜"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "数据不完整，无法形成交易信号"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 10000.0
+  },
+  {
+    "timestamp": "2025-07-01T00:05:00",
+    "analysis": "BTC和ETH的MACD柱状图均为正且上升，显示看涨动量。BTC上升0.1%，ETH上升0.3%。BNB和SOL缺乏明确信号。市场显示温和上升趋势，但RSI缺失需谨慎。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "MACD正信号强势，柱状图1.12显示上升动量，趋势向上"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "MACD柱状图0.07为正，价格上涨0.3%，动量可靠"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD信号弱（0.01），动量不足，暂不介入"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD无信号，尽管成交量大但缺乏方向确认"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 10000.0
+  },
+  {
+    "timestamp": "2025-07-01T00:10:00",
+    "analysis": "BTC MACD强势上升至5.70，柱状图2.54显示强劲动量，价格上涨0.07%。ETH MACD稳定但柱状图收窄至0.04。SOL负信号确认。市场整体呈上升趋势，BTC领涨。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 27,
+        "reason": "MACD柱状图扩张至2.54，强势上升动量，持仓盈利+1.37，继续持有"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "MACD柱状图收窄0.04但仍为正，持仓轻微亏损-1.78，观望"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD信号弱（0.01），低于介入阈值，暂不建仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD负转向，价格下跌，风险上升，保持观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9997.586332226823
+  },
+  {
+    "timestamp": "2025-07-01T00:15:00",
+    "analysis": "BTC MACD爆发式上升至10.49，柱状图4.85创新高，价格上涨0.09%。ETH MACD稳步上升至0.17，柱状图保持0.04。SOL转正至0.01。市场强势上升，BTC领导。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 27,
+        "reason": "MACD柱状图4.85持续扩张，超强上升动量，持仓盈利+3.62，继续持有"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "MACD稳定上升至0.17，柱状图0.04保持正值，成交量增加"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "MACD转正0.01，价格上涨0.28%，成交量激增，介入机会"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD虽升至0.05但仍弱，柱状图0.02偏小，观望"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 10000.318224341157
+  },
+  {
+    "timestamp": "2025-07-01T00:20:00",
+    "analysis": "市场出现回调。BTC MACD柱状图大幅收窄至0.43，ETH MACD转负-0.15，SOL MACD负转向-0.01。价格均下跌，BTC-0.15%，ETH-0.25%，SOL-0.38%。上升动量衰退，风险上升。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 27,
+        "reason": "MACD柱状图收窄至0.43但仍正，MA_5支撑107228.28，持仓微亏，观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "MACD转负-0.15，柱状图-0.15确认下行，持仓亏损-7.61，减仓止损"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "MACD负转向-0.01，价格跌破MA_5，持仓亏损-8.00，快速止损"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图转负-0.00，暂不介入，保留现金"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9981.330231239106
+  },
+  {
+    "timestamp": "2025-07-01T00:25:00",
+    "analysis": "市场全面下跌。BTC MACD柱状图大幅恶化至-4.63，ETH MACD柱状图-0.30持续负值，SOL MACD-0.03确认弱势。所有资产价格均下行，BTC-0.09%，ETH-0.11%，SOL-0.45%。下行动量明显，风险急剧上升。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-4.63极度恶化，价格跌破MA_5，持仓亏损-2.50，立即止损"
+      },
+      {
+        "symbol": "ETH",
+        "action": "CLOSE",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.30持续负值，价格跌破MA_5，持仓亏损-4.10，全部止损"
+      },
+      {
+        "symbol": "SOL",
+        "action": "CLOSE",
+        "target_allocation_pct": 0,
+        "reason": "MACD转负-0.03，价格跌破MA_5至153.91，持仓亏损-6.77，全部止损"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.03转负，MA_5下跌，风险区域，暂不介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9972.857187274432
+  },
+  {
+    "timestamp": "2025-07-01T00:30:00",
+    "analysis": "市场继续深度调整。BTC MACD柱状图恶化至-7.13创极值，ETH MACD柱状图-0.38持续恶化，SOL MACD-0.05负值。所有资产价格均跌破MA_5支撑，下行趋势确认。BNB唯一相对抗跌。市场处于明确熊市。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-7.13极度恶化，价格跌至106972低点，暂不介入"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.38恶化中，价格跌破MA_5，成交量激增，观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.05持续负值，价格跌破MA_5，成交量突增，暂不入场"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD虽负但相对抗跌，价格接近MA_5，等待触底反弹信号"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9970.28351590584
+  },
+  {
+    "timestamp": "2025-07-01T00:35:00",
+    "analysis": "市场开始反弹迹象。BTC价格上涨+0.05%至107153.90，MACD柱状图虽仍负但收窄至-5.86（前值-7.13）。ETH价格上升0.08%，SOL上升0.16%。BNB价格小幅上涨。底部形成可能性增加，但确认需等待MACD转正。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "MACD柱状图收窄至-5.86显示底部迹象，价格反弹至107153.90，分批建仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "MACD柱状图收窄至-0.32，价格上升并接近MA_5，反弹信号初现"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "MACD柱状图收窄至-0.05，价格上升0.16%，成交量回落，分批低吸"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.03，价格接近MA_5，观望MACD转正再介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9970.28351590584
+  },
+  {
+    "timestamp": "2025-07-01T00:40:00",
+    "analysis": "反弹继续强化。BTC价格上涨+0.08%至107240.20，MACD柱状图收窄至-1.45（从-5.86），显示下行动量快速衰退。ETH价格上升0.13%，柱状图收窄至-0.13。SOL价格上升0.23%，柱状图收窄至-0.03。三资产均盈利，底部反弹确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "MACD柱状图快速收窄至-1.45，价格站稳MA_5上方，持仓盈利+1.21"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "MACD柱状图收窄至-0.13，价格突破MA_5至2487.37，持仓盈利+1.71"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "MACD柱状图收窄至-0.03接近零轴，价格上升0.23%，持仓盈利+2.48"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.01接近零轴，观望MACD正转后再介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9973.802591498665
+  },
+  {
+    "timestamp": "2025-07-01T00:45:00",
+    "analysis": "反弹加速突破。BTC MACD转正至1.81，柱状图1.87创新高，价格上涨0.02%至107260。ETH MACD柱状图转正0.06，价格上升0.08%突破MA_10。SOL柱状图-0.01接近零轴。三资产均涨，下行动量完全消退，上升趋势正式确立。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 28,
+        "reason": "MACD转正至1.81，柱状图1.87创新高，突破支撑，趋势确认，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "MACD柱状图转正0.06，价格突破MA_10，持仓盈利+2.87，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "MACD柱状图-0.01即将转正，价格上破MA_5，持仓盈利+2.25，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图-0.02负值，落后于其他资产，观望"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9975.0998696875
+  },
+  {
+    "timestamp": "2025-07-01T00:50:00",
+    "analysis": "上升趋势强劲加速。BTC MACD爆发至6.76，柱状图5.33创新高，价格上涨0.02%。ETH MACD柱状图0.28扩张，价格上升0.11%。SOL MACD柱状图0.01转正。三资产均涨且持仓盈利+12.44。上升动量极强，趋势确认无疑。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "MACD柱状图5.33超强扩张，价格站稳MA_10上方，持仓盈利+2.48"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "MACD柱状图0.28扩张，价格上升0.11%突破MA_10，持仓盈利+4.96"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "MACD柱状图0.01转正，价格上升0.19%，持仓盈利+5.00，趋势确认"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图0.00中性，落后主流资产，观望突破"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9980.219212413258
+  },
+  {
+    "timestamp": "2025-07-01T00:55:00",
+    "analysis": "上升趋势极度强势。BTC MACD爆发至11.77创历史新高，柱状图8.12扩张，价格上涨0.03%。ETH MACD柱状图0.38继续扩张。SOL MACD柱状图0.02转正。三资产均创高，持仓盈利+14.48。上升动量无比强劲，买方主导明显。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "MACD爆发至11.77历史新高，柱状图8.12扩张，价格破新高，持仓盈利+3.18"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "MACD柱状图0.38扩张，价格小幅回调但站稳MA_10，持仓盈利+4.75"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "MACD柱状图0.02转正，价格上升0.05%创新高，持仓盈利+6.55"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD柱状图0.01接近零轴，滞后主流，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9982.255235346012
+  },
+  {
+    "timestamp": "2025-07-01T01:00:00",
+    "analysis": "上升趋势继续但出现调整信号。BTC MACD继续上升至14.19创新高，但柱状图收窄至8.30（前值8.12），显示动量略有减弱。ETH MACD柱状图0.42扩张。SOL MACD柱状图0.03转正但价格回调-0.14%。BNB MACD转正0.02。持仓盈利+11.91但需警惕顶部。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "MACD柱状图收窄至8.30显示减速，价格小幅回调，部分获利了结保护收益"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "MACD柱状图0.42扩张但价格横盘，成交量增加，可逐步减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "价格回调至154.50，MACD柱状图0.03弱，成交量激增，高位减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "MACD转正0.02，价格接近MA_5，观望突破后再考虑"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9979.681690833764
+  },
+  {
+    "timestamp": "2025-07-01T01:05:00",
+    "analysis": "上升趋势强势延续，RSI首次出现。BTC RSI 68.51进入超买，MACD柱状图10.64扩张至19.33，价格上涨0.06%。ETH RSI 66.03接近超买，MACD柱状图0.51扩张。SOL RSI 53.28中性，MACD柱状图0.03。BNB RSI 59.96。持仓盈利+13.69，但RSI超买风险显现。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "BTC RSI 68.51超买风险，MACD虽强但需防回调，持仓盈利+4.24，继续减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "ETH RSI 66.03接近超买，MACD柱状图0.51，价格突破MA_5，持仓盈利+6.37"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 53.28中性，MACD柱状图0.03，价格稳健，持仓盈利+3.08"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 59.96中性，MACD柱状图0.02，观望更强信号"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9983.14352600693
+  },
+  {
+    "timestamp": "2025-07-01T01:10:00",
+    "analysis": "上升趋势极度强势，但风险信号加重。BTC RSI 70.67进入极端超买，MACD柱状图14.33创新高至26.77，价格上涨0.06%。ETH RSI 69.24超买，MACD柱状图0.68扩张。SOL RSI 57.31温和。三资产均创新高但RSI极端，持仓盈利+19.86，顶部风险明显。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 15,
+        "reason": "BTC RSI 70.67极端超买，MACD虽高但柱状图可能见顶，持仓盈利+5.91，快速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "ETH RSI 69.24超买，MACD柱状图0.68可能见顶迹象，持仓盈利+9.01，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 57.31温和，MACD柱状图0.05，价格稳健，可继续持有"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 61.96中等，MACD柱状图0.03，暂不介入"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9989.317712655804
+  },
+  {
+    "timestamp": "2025-07-01T01:15:00",
+    "analysis": "超买状态持续但出现横盘迹象。BTC RSI 70.54保持极端超买，MACD柱状图15.52仍高但价格小幅回落-0.00%。ETH RSI 67.78超买，MACD柱状图0.71扩张但价格回落-0.28%。SOL RSI 57.75温和，MACD柱状图0.06。持仓盈利+12.50，市场处于顶部徘徊区域，需警惕回调。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BTC RSI 70.54仍极端超买，价格横盘显示上升乏力，持仓盈利+3.14，保持谨慎"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "ETH RSI 67.78超买，价格回落-0.28%显示卖压，持仓盈利+4.22，继续持有"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 57.75温和，MACD柱状图0.06稳定，价格突破155创新高，相对强势"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 64.35升至中高位，MACD柱状图0.05，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9987.841382484512
+  },
+  {
+    "timestamp": "2025-07-01T01:20:00",
+    "analysis": "市场继续冲高但风险加重。BTC RSI 71.22触及极端，MACD柱状图16.13扩张至36.75创历史新高，价格上涨0.02%至107450。ETH RSI 63.43回落，MACD柱状图0.58。SOL RSI 57.75稳定。BNB RSI 63.78。价格创新高但RSI极端，持仓盈利+11.92，顶部风险极大。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "BTC RSI 71.22极端超买创新高，MACD柱状图16.13顶部迹象，持仓盈利+3.41，快速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 5,
+        "reason": "ETH RSI 63.43回落显示峰值，MACD柱状图0.58可能见顶，持仓盈利+3.37，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 57.75温和，MACD柱状图0.06稳定，持仓盈利+5.14，保持持有"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 63.78中等偏高，MACD柱状图0.05，观望"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9987.265090745983
+  },
+  {
+    "timestamp": "2025-07-01T01:25:00",
+    "analysis": "回调确认，超买风险释放。BTC价格下跌-0.08%至107359.90，RSI 63.75从71.22大幅回落，MACD柱状图10.87收窄（从16.13）。ETH价格下跌-0.94%，RSI 58.92回落。SOL价格下跌-0.13%，RSI 54.37。回调信号确认，减仓策略有效保护了收益。持仓盈利+6.43。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 6,
+        "reason": "BTC价格回调，RSI 63.75回落，MACD柱状图收窄至10.87，持仓盈利+1.15，继续减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 3,
+        "reason": "ETH价格下跌-0.94%，RSI 58.92下滑，MACD柱状图0.35收窄，持仓盈利+1.22，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL价格小幅回调，RSI 54.37稳定，MACD柱状图0.05，持仓盈利+4.06，保持持有"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 63.02中等，MACD柱状图0.05，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9984.322708293901
+  },
+  {
+    "timestamp": "2025-07-01T01:30:00",
+    "analysis": "市场快速反弹创新高，风险再现。BTC价格上涨+0.07%至107440创新高，RSI 67.06回升，MACD柱状图10.91保持。ETH价格上升0.26%至2498.41创新高，RSI 66.10升高。SOL上升0.14%，RSI 57.19。BNB RSI 65.66升高。持仓盈利+9.46，但RSI再度接近超买区域。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 5,
+        "reason": "BTC创新高但RSI 67.06再度升高，持仓盈利+1.74，防范超买风险，观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 3,
+        "reason": "ETH创新高至2498.41，RSI 66.10升高，MACD柱状图0.50，持仓盈利+2.52"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL上升0.14%，RSI 57.19温和，MACD柱状图0.05稳定，持仓盈利+5.20"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 65.66升高，MACD柱状图0.06，成交量增加，观望突破"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9987.35047901014
+  },
+  {
+    "timestamp": "2025-07-01T01:35:00",
+    "analysis": "市场开始回调，超买风险缓解。BTC价格下跌-0.09%至107343.30，RSI 59.94大幅回落，MACD柱状图5.05收窄至32.50。ETH价格下跌-0.12%，RSI 60.84下降。SOL价格下跌-0.11%，RSI 54.39温和。布林带数据首次出现，所有资产都在中轨附近。持仓盈利+7.26，回调确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 4,
+        "reason": "BTC RSI 59.94下滑，MACD柱状图5.05快速收窄，价格接近MA_20支撑，减仓完成"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 2,
+        "reason": "ETH RSI 60.84回落，MACD柱状图0.41收窄，价格在MA_20上方，持仓盈利+1.92"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 54.39温和，MACD柱状图0.04稳定，价格在MA_20和MA_10之间，持仓盈利+4.32"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 58.33下滑，MACD柱状图0.04，价格在MA_20下方，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9985.158358740042
+  },
+  {
+    "timestamp": "2025-07-01T01:40:00",
+    "analysis": "回调加深，风险指标恶化。BTC价格下跌-0.06%至107278.60，RSI 55.69继续下滑，MACD转负至-2.53（柱状图从正转负）。ETH价格下跌-0.17%，RSI 54.20下降。SOL价格下跌-0.10%，RSI 51.82回升。BNB RSI 53.35中性。MACD转负为关键警告，持仓盈利+5.10，风险上升。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BTC MACD转负-2.53，RSI 55.69继续下滑，价格跌破MA_5，持仓盈利+0.54，清仓止损"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "ETH MACD柱状图0.10收窄，RSI 54.20下滑，价格接近MA_20，持仓盈利+1.07，清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "SOL MACD柱状图0.02衰竭，RSI 51.82，价格在MA_20上方但趋势转弱，清仓+3.49"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 53.35中性，MACD柱状图0.00，暂不介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9982.999599826577
+  },
+  {
+    "timestamp": "2025-07-01T01:45:00",
+    "analysis": "市场底部初现，MACD柱状图转负缓解。BTC价格小幅反弹+0.02%至107294.80，RSI 56.52略升，MACD柱状图-6.46仍负但缓解。ETH价格上升+0.08%，RSI 56.42，MACD柱状图-0.01接近零轴。SOL价格上升+0.09%，RSI 53.87温和。成交量萎缩，可能底部形成。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BTC MACD柱状图-6.46仍负，RSI 56.52中性，观望MACD转正确认"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "ETH MACD柱状图-0.01接近零轴，价格反弹至2493.03，等待MACD转正"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "SOL MACD柱状图0.01转正，价格上升0.09%，可能先手反弹"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 59.43升高，MACD柱状图0.01转正，价格上升0.09%"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9981.742220878677
+  },
+  {
+    "timestamp": "2025-07-01T01:50:00",
+    "analysis": "市场再度下跌，底部尚未确认。BTC价格下跌-0.15%至107133.30，RSI 47.03下滑至中性偏弱，MACD柱状图-17.54恶化。ETH价格下跌-0.28%，RSI 47.08弱势，MACD柱状图-0.47。SOL价格下跌-0.38%，RSI 45.25弱，成交量激增。BNB价格下跌-0.14%，RSI 49.28。下行压力持续，底部尚未形成。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BTC MACD柱状图-17.54极度恶化，RSI 47.03继续下滑，跌破MA_5，继续观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "ETH MACD柱状图-0.47恶化，RSI 47.08弱势，价格跌至2486下方，观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "SOL MACD柱状图-0.02转负，RSI 45.25弱，成交量激增，观望底部"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB MACD柱状图-0.03负转，RSI 49.28下滑，价格跌破MA_20"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9981.742220878677
+  },
+  {
+    "timestamp": "2025-07-01T01:55:00",
+    "analysis": "市场触底反弹初现。BTC价格上升+0.04%至107171.80，RSI 49.22略升，MACD柱状图-21.56虽极负但大幅收窄（从-17.54恶化再收窄），显示底部可能形成。ETH价格上升+0.06%，RSI 49.14升至中性，MACD柱状图-0.65收窄。SOL价格上升+0.04%，RSI 46.21微升。BNB RSI 51.99升至中性。成交量萎缩，底部信号增强。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "BTC MACD柱状图-21.56极值且收窄，RSI 49.22触底反弹，价格反弹，分批建仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "ETH MACD柱状图-0.65收窄，RSI 49.14触底，价格反弹至2487.62，低吸建仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 10,
+        "reason": "SOL MACD柱状图-0.04接近零轴，RSI 46.21触底，成交量萎缩，分批建仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 51.99升至中性，MACD柱状图-0.04，观望确认后再建仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9981.742220878677
+  },
+  {
+    "timestamp": "2025-07-01T02:00:00",
+    "analysis": "底部反弹受阻，风险再现。BTC价格小幅上升+0.02%至107189.30，RSI 50.23保持中性，MACD柱状图-22.06再度恶化（从-21.56）。ETH价格持平，RSI 49.17弱，MACD柱状图-0.73恶化。SOL价格下跌-0.16%，RSI 42.97弱化，成交量激增。建仓后立即面临风险。持仓微幅亏损-2.03。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BTC MACD柱状图-22.06再度恶化，RSI 50.23保持中性，暂不加仓，观望确认"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "ETH MACD柱状图-0.73恶化，RSI 49.17弱，价格持平，保持持仓观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL MACD柱状图-0.06恶化，RSI 42.97弱化，价格下跌，成交量激增警示"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB MACD柱状图-0.06恶化，RSI 50.94中性偏弱，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9978.227825549953
+  },
+  {
+    "timestamp": "2025-07-01T02:05:00",
+    "analysis": "市场缓慢反弹，底部确认迹象增加。BTC价格上升+0.02%至107210，RSI 51.45升至中性，MACD柱状图-20.12虽负但缓解趋势。ETH价格上升+0.11%，RSI 52.94升至中性上方，MACD柱状图-0.59缓解。SOL价格下跌-0.09%但RSI 41.79开始稳定。持仓小幅盈利+1.03，市场显示底部特征：价格反弹、RSI升高、成交量萎缩。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "BTC RSI 51.45升至中性，MACD柱状图-20.12缓解，价格反弹持仓+0.23，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 13,
+        "reason": "ETH RSI 52.94升至中性上方，MACD柱状图-0.59缓解，价格上升，持仓+1.13"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 41.79稳定，MACD柱状图-0.08缓解，价格接近底部，持仓-2.33"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 53.95升至中性，MACD柱状图-0.04，观望突破"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9979.297584901498
+  },
+  {
+    "timestamp": "2025-07-01T02:10:00",
+    "analysis": "市场反弹持续但动力有限。BTC价格上升+0.02%至107233，RSI 52.84保持中性，MACD柱状图-16.58缓解但仍负。ETH价格下跌-0.03%，RSI 51.92中性，MACD柱状图-0.51缓解。SOL价格持平，RSI 41.65弱。成交量萎缩。持仓微幅盈利+1.04，底部区域波动。市场缺乏强势反弹动力。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "BTC RSI 52.84中性，MACD柱状图-16.58缓解但负值，持仓+0.56，维持持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 13,
+        "reason": "ETH RSI 51.92中性，MACD柱状图-0.51缓解，价格小幅下跌，持仓+0.80"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 41.65弱，MACD柱状图-0.09恶化，价格持平在底部，持仓-2.40"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 53.71中性，MACD柱状图-0.03恶化，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9979.217176649794
+  },
+  {
+    "timestamp": "2025-07-01T02:15:00",
+    "analysis": "市场缓慢反弹，底部特征增强。BTC价格上升+0.02%至107254.90，RSI 54.19升至中性偏上，MACD柱状图-12.24缓解。ETH价格持平，RSI 51.90中性，MACD柱状图-0.44缓解。SOL价格上升+0.04%，RSI 42.86略升。BNB RSI 57.70升至中性偏上，MACD转正。持仓盈利+1.64，底部确认迹象增强：RSI普遍上升、MACD缓解。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 54.19升至中性偏上，MACD柱状图-12.24缓解且MACD线跌近信号线，持仓+0.86，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "ETH RSI 51.90中性，MACD柱状图-0.44缓解，价格稳定，持仓+0.79，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 42.86略升但仍弱，MACD柱状图-0.08，持仓-2.01，保持等待"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 8,
+        "reason": "BNB RSI 57.70升至中等偏高，MACD转正0.02，价格上升0.06%，可初步建仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9979.906386610812
+  },
+  {
+    "timestamp": "2025-07-01T02:20:00",
+    "analysis": "市场缓慢反弹，RSI普遍升高。BTC RSI 54.88上升，MACD柱状图-8.22缓解。ETH RSI 53.73升至中性，MACD柱状图-0.30缓解。BNB RSI 59.31升至中等偏高，MACD柱状图0.02为正。SOL RSI 40.59仍弱，MACD柱状图-0.08。持仓总盈利-0.47，加仓后SOL拖累。底部反弹动力逐步增强。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 54.88升至中性偏上，MACD柱状图-8.22缓解，持仓+0.99，维持持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "ETH RSI 53.73升至中性，MACD柱状图-0.30缓解，持仓+1.47，维持持仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BNB RSI 59.31升至中等偏高，MACD柱状图0.02为正，持仓+0.05，表现最好"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 40.59弱，MACD柱状图-0.08，持仓-2.98，保持持有观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9979.229269322368
+  },
+  {
+    "timestamp": "2025-07-01T02:25:00",
+    "analysis": "反弹力度加强，多资产RSI升高。BTC RSI 55.91升至中性偏上，MACD柱状图-4.32快速缓解。ETH RSI 57.18升至中等偏高，MACD柱状图-0.06接近零轴。BNB RSI 59.69升至中等，MACD柱状图0.04为正。SOL RSI 40.13仍弱但稳定。持仓总盈利+1.10方向正确。成交量萎缩显示底部特征。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BTC RSI 55.91升至中性偏上，MACD柱状图-4.32快速缓解，持仓+1.25，可加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 17,
+        "reason": "ETH RSI 57.18升至中等偏高，MACD柱状图-0.06接近零轴，持仓+2.93，可加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 59.69升至中等，MACD柱状图0.04为正，持仓+0.09，可加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 40.13弱但稳定，MACD柱状图-0.08，持仓-3.17，等待反弹"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9980.801722422442
+  },
+  {
+    "timestamp": "2025-07-01T02:30:00",
+    "analysis": "市场走势分化，反弹受阻。BTC RSI 58.63升至中等偏高，MACD柱状图0.85转正为关键信号，价格上升0.04%。ETH RSI 54.33下降，MACD柱状图0.00接近零轴。BNB RSI 50.83下降，MACD柱状图0.01。SOL RSI 41.55微升。BTC领涨但其他资产滞后。持仓总盈利+0.41。成交量激增表明多头介入。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "BTC MACD柱状图0.85转正为强势信号，RSI 58.63升至中等偏高，持仓+1.95，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "ETH RSI 54.33下降，MACD柱状图0.00停滞，持仓+1.98，观望MACD转正"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 9,
+        "reason": "BNB RSI 50.83下降，MACD柱状图0.01，价格下跌-0.1%，持仓-0.73，观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 41.55微升，MACD柱状图-0.07，持仓-2.79，继续持有等待"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9980.11892790865
+  },
+  {
+    "timestamp": "2025-07-01T02:35:00",
+    "analysis": "市场回调加深，反弹失败信号。BTC价格下跌-0.07%，RSI 52.10回落，MACD柱状图-0.57转负。ETH价格下跌-0.16%，RSI 47.95下滑。SOL价格下跌-0.16%，RSI 37.70极弱。BNB价格下跌-0.05%，RSI 47.38下滑。所有资产RSI普遍下滑，MACD再度转负。持仓总亏损-5.58，反弹失败确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "BTC MACD转负-0.57，RSI 52.10下滑，反弹失败，持仓+0.25，减仓保护"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "ETH RSI 47.95下滑，MACD柱状图-0.19，持仓-0.38，快速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 47.38下滑，MACD柱状图-0.03转负，持仓-1.11，清仓止损"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "SOL RSI 37.70极弱，MACD柱状图-0.07，持仓-4.34，清仓止损"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9973.97477522345
+  },
+  {
+    "timestamp": "2025-07-01T02:40:00",
+    "analysis": "市场继续下跌，风险指标恶化。BTC价格下跌-0.02%至107220.50，RSI 50.29保持中性，MACD柱状图-2.80恶化。ETH价格下跌-0.07%，RSI 45.52下滑至弱，MACD柱状图-0.40恶化。SOL RSI 36.78极弱。BNB RSI 47.63下滑。所有资产RSI均下滑至50以下，MACD普遍为负。持仓微亏-1.05。底部尚未明确。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BTC MACD柱状图-2.80恶化，RSI 50.29保持中性但无反弹力，持仓-0.13，清仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "ETH RSI 45.52下滑，MACD柱状图-0.40恶化，持仓-0.92，清仓止损"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 47.63下滑，MACD柱状图-0.05负值，暂不介入"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "SOL RSI 36.78极弱创新低，MACD柱状图-0.08，暂不介入"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9971.074574240867
+  },
+  {
+    "timestamp": "2025-07-01T02:45:00",
+    "analysis": "市场继续深度下跌，极度悲观。BTC价格下跌-0.11%至107107.10，RSI 42.67弱化，MACD柱状图-10.74极度恶化至-19.67。ETH价格下跌-0.05%，RSI 43.64弱，MACD柱状图-0.59。SOL价格下跌-0.16%，RSI 33.29触底。BNB RSI 41.35弱。成交量激增。持仓已清空。市场处于极度悲观阶段，底部临界。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BTC MACD柱状图-10.74极度恶化，RSI 42.67触底前夜，观望触底"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "ETH MACD柱状图-0.59恶化，RSI 43.64弱，观望反弹"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "SOL RSI 33.29触底，MACD柱状图-0.08，成交量激增，极度悲观"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 41.35弱，MACD柱状图-0.10，观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9969.758741965332
+  },
+  {
+    "timestamp": "2025-07-01T02:50:00",
+    "analysis": "市场触底极值，反弹临界。BTC价格下跌-0.06%至107047.90创本轮新低，RSI 39.33触底，MACD柱状图-18.60极度恶化至-32.18创历史极值。SOL RSI 30.32触底，MACD柱状图-0.10缓解。ETH RSI 40.36触底。BNB RSI 37.37触底。成交量激增至82873显示极度恐慌。所有资产RSI均触底，底部特征确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BTC MACD柱状图-32.18极值且开始缓解，RSI 39.33触底，价格触底，分批建仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 40.36触底，MACD柱状图-0.81缓解，成交量激增，分批建仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "SOL RSI 30.32触底反弹先行，MACD柱状图-0.10缓解，成交量爆增，大幅建仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 37.37触底，MACD柱状图-0.15缓解，价格跌破BB下轨，分批建仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9969.758741965332
+  },
+  {
+    "timestamp": "2025-07-01T02:55:00",
+    "analysis": "底部建仓完成，市场显示触底特征。BTC价格小幅上升+0.002%至107050.10，RSI 39.52保持底部，MACD柱状图-22.28极度负值但缓解（前值-18.60）。SOL RSI 33.38略升，价格反弹至153.27。ETH和BNB价格小幅波动。持仓总体微亏-0.01但方向正确。成交量萎缩至9932低位。底部特征确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BTC MACD柱状图-22.28极值缓解，RSI 39.52触底，持仓-0.36，等待RSI反弹"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 40.12触底，MACD柱状图-0.92缓解，持仓-0.49，成交量萎缩"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "SOL RSI 33.38略升，价格反弹至153.27，持仓+0.77，表现最佳"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 39.73触底，MACD柱状图-0.16缓解，持仓+0.07，触底确认"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9967.164585609193
+  },
+  {
+    "timestamp": "2025-07-01T03:00:00",
+    "analysis": "底部反弹初现，风险缓解。BTC价格上升+0.01%至107062.60，RSI 40.65微升，MACD柱状图-22.48缓解（从-22.28）。ETH价格上升+0.07%，RSI 43.79升至中性下方。SOL RSI 33.38保持，MACD柱状图-0.08缓解。BNB价格持平，RSI 40.16微升。持仓总体微幅盈利+1.59，底部反弹确认。成交量增加至57814。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BTC RSI 40.65微升，MACD柱状图-22.48缓解，价格反弹，持仓-0.12，持仓观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 43.79升至中性下方，MACD柱状图-0.82缓解，价格反弹，持仓+0.81"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "SOL RSI 33.38保持，MACD柱状图-0.08缓解，持仓+0.77，表现稳定"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 40.16微升，MACD柱状图-0.16缓解，持仓+0.13，保持持仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9968.753217483361
+  },
+  {
+    "timestamp": "2025-07-01T03:05:00",
+    "analysis": "反弹遇阻，波动加大。BTC价格上升+0.01%至107074.70，RSI 41.79升至中性下方，MACD柱状图-20.46缓解。ETH价格下跌-0.11%，RSI 39.96下滑。SOL RSI 33.69略升，价格微升。BNB价格下跌-0.03%，RSI 38.02下滑。持仓总体微幅盈利+0.62，波动中保持底部状态。成交量保持高位46198。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BTC RSI 41.79升至中性下方，MACD柱状图-20.46缓解，持仓+0.10，持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 39.96下滑，MACD柱状图-0.87缓解，持仓-1.07，保持观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "SOL RSI 33.69略升，MACD柱状图-0.07接近零轴，持仓+0.87，表现稳健"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 38.02下滑，MACD柱状图-0.16，持仓-0.28，观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9966.788837243963
+  },
+  {
+    "timestamp": "2025-07-01T03:10:00",
+    "analysis": "底部反弹停滞，风险再现。BTC价格下跌-0.01%至107059.10，RSI 40.71保持中性下方，MACD柱状图-18.79缓解但幅度变小。ETH价格上升+0.04%，RSI 41.97升至中性下方。SOL RSI 34.01升至底部边缘。BNB RSI 36.51下滑至极弱。持仓总体微幅盈利+0.08，反弹乏力。成交量下降至16547，萎缩显著。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 40.71停滞，MACD柱状图缓解放缓，持仓-0.19，谨慎减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "ETH RSI 41.97升至中性下方，MACD柱状图-0.78缓解，持仓-0.38，观望"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "SOL RSI 34.01升至底部边缘，MACD柱状图-0.06极近零轴，持仓+0.97"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 36.51下滑至极弱，MACD柱状图-0.16，持仓-0.57，谨慎减仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9966.998406495622
+  },
+  {
+    "timestamp": "2025-07-01T03:15:00",
+    "analysis": "反弹加速，底部确认。BTC价格上升+0.06%至107126.20，RSI 47.08升至中性，MACD柱状图-12.34快速缓解（从-18.79）。ETH价格上升+0.12%，RSI 47.73升至中性。SOL RSI 40.36升至中性下方，MACD柱状图-0.03接近零轴。持仓总体盈利+5.08转正，底部反弹加速确认。成交量保持27036高位。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "BTC RSI 47.08升至中性，MACD柱状图-12.34快速缓解，持仓+1.06，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 19,
+        "reason": "ETH RSI 47.73升至中性，MACD柱状图-0.50缓解，持仓+1.74，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 17,
+        "reason": "SOL RSI 40.36升至中性下方，MACD柱状图-0.03极近零轴，持仓+2.92，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 36.12仍弱，MACD柱状图-0.16，持仓-0.64，观望"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9972.24619852137
+  },
+  {
+    "timestamp": "2025-07-01T03:20:00",
+    "analysis": "反弹持续强化，多资产RSI升至中性。BTC价格上升+0.02%至107145，RSI 48.74接近50，MACD柱状图-6.15快速缓解（从-12.34）。ETH RSI 48.72接近50，MACD柱状图-0.25快速缓解。SOL RSI 43.86升至中性下方，MACD柱状图-0.00触及零轴。持仓总体盈利+6.90确认反弹加速。SOL成交量激增至100741创新高。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "BTC RSI 48.74接近50突破点，MACD柱状图-6.15快速缓解，持仓+1.41，等待突破"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 19,
+        "reason": "ETH RSI 48.72接近50，MACD柱状图-0.25快速缓解，持仓+2.12，等待突破"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "SOL MACD柱状图-0.00触及零轴，RSI 43.86升至中性，成交量爆增，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 35.01仍弱，MACD柱状图-0.15，持仓-0.84，观望突破"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9973.864333744288
+  },
+  {
+    "timestamp": "2025-07-01T03:25:00",
+    "analysis": "反弹突破关键点，多资产RSI突破50。BTC RSI 50.86突破50关键点，MACD柱状图-0.11极度缓解至-39.35接近信号线。ETH RSI 49.65接近50，MACD柱状图-0.03极度缓解。SOL RSI 45.57升至中性下方，MACD柱状图0.02转正。持仓总体盈利+8.23确认强势反弹。成交量萎缩表明市场平衡。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "BTC RSI 50.86突破50关键点，MACD柱状图-0.11极度缓解，持仓+1.90，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "ETH RSI 49.65接近50，MACD柱状图-0.03极度缓解，持仓+2.49，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "SOL MACD柱状图0.02转正，RSI 45.57升至中性，持仓+4.93，继续加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 33.70仍弱，MACD柱状图-0.14，持仓-1.08，观望"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9975.085193932115
+  },
+  {
+    "timestamp": "2025-07-01T03:30:00",
+    "analysis": "反弹受阻，风险信号出现。BTC价格下跌-0.05%至107113.10，RSI 46.08回落至中性下方，MACD柱状图0.58转正为好信号但价格回调。ETH价格下跌-0.12%，RSI 44.49回落。SOL价格下跌-0.08%，RSI 42.76回落。BNB RSI 31.46极弱。持仓总体盈利+2.13，反弹受阻。成交量变化不大。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 23,
+        "reason": "BTC MACD柱状图0.58转正为好信号，但RSI 46.08回落，持仓+0.54，观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "ETH RSI 44.49回落至中性下方，MACD柱状图-0.06，持仓-0.09，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 42.76回落，MACD柱状图0.03保持正值，持仓+3.18，观望"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BNB RSI 31.46极弱，MACD柱状图-0.14，持仓-1.50，加强减仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9968.65818069502
+  },
+  {
+    "timestamp": "2025-07-01T03:35:00",
+    "analysis": "反弹再次启动，SOL突破50。BTC价格上升+0.03%至107143.20，RSI 48.86接近50，MACD柱状图3.21转正为关键信号。ETH价格小幅上升，RSI 44.66保持中性下方。SOL价格上升+0.18%，RSI 50.21突破50关键点，MACD柱状图0.05转正。持仓总体盈利+6.99继续向上。成交量活跃28638。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "BTC MACD柱状图3.21转正为强信号，RSI 48.86接近50，持仓+1.24，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "ETH RSI 44.66保持中性下方，MACD柱状图-0.06，持仓-0.02，等待突破"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 23,
+        "reason": "SOL RSI 50.21突破50关键点，MACD柱状图0.05转正，持仓+7.03，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BNB RSI 34.13仍弱，MACD柱状图-0.12，持仓-1.26，观望"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9973.521791945577
+  },
+  {
+    "timestamp": "2025-07-01T03:40:00",
+    "analysis": "反弹回调深化，风险信号增加。BTC价格下跌-0.03%至107105.70，RSI 45.69回落至中性下方，MACD柱状图2.71虽正但缩小。ETH价格下跌-0.05%，RSI 42.51回落。SOL价格下跌-0.05%，RSI 47.73回落至中性下方。BNB RSI 32.65极弱。持仓总体盈利+3.29回落。成交量4562萎缩。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "BTC RSI 45.69回落，MACD柱状图2.71正值但缩小，持仓+0.36，谨慎持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 42.51回落，MACD柱状图-0.11，持仓-1.08，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "SOL RSI 47.73回落但MACD柱状图0.06保持正值，持仓+5.52，保持"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 32.65极弱，MACD柱状图-0.11，持仓-1.51，清仓止损"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9969.785224867921
+  },
+  {
+    "timestamp": "2025-07-01T03:45:00",
+    "analysis": "市场继续回调，风险加重。BTC价格下跌-0.03%至107077.10，RSI 43.38继续下滑至中性下方，MACD柱状图0.83虽正但继续缩小。ETH价格下跌-0.01%，RSI 41.98继续下滑。SOL价格下跌-0.05%，RSI 44.21继续下滑。BNB RSI 29.87触底，MACD柱状图-0.11负值。持仓总体微幅亏损-0.13。成交量7875萎缩。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 43.38继续下滑，MACD柱状图0.83缩小，持仓-0.30，加速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 14,
+        "reason": "ETH RSI 41.98继续下滑，MACD柱状图-0.14，持仓-1.09，加速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 44.21继续下滑但MACD柱状图0.06保持正值，持仓+3.28，观望"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 29.87触底，MACD柱状图-0.11转负，持仓-2.02，全部清仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9965.925217757329
+  },
+  {
+    "timestamp": "2025-07-01T03:50:00",
+    "analysis": "市场再度反弹，多资产RSI接近50。BTC价格上升+0.07%至107146.40，RSI 49.98接近50关键点，MACD柱状图4.26扩张为好信号。ETH价格上升+0.09%，RSI 47.36接近50，MACD柱状图-0.00接近零轴。SOL价格上升+0.12%，RSI 49.31接近50，MACD柱状图0.06保持正值。持仓总体盈利+7.46反弹。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "BTC RSI 49.98接近50，MACD柱状图4.26扩张，持仓+0.94，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "ETH RSI 47.36接近50，MACD柱状图-0.00接近零轴，持仓+0.40，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "SOL RSI 49.31接近50，MACD柱状图0.06保持正值，持仓+6.12，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 32.10仍弱，MACD柱状图-0.09，暂不介入"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9969.792675226772
+  },
+  {
+    "timestamp": "2025-07-01T03:55:00",
+    "analysis": "反弹突破确认，多资产RSI突破50。BTC RSI 50.25突破50关键点，MACD柱状图6.70扩张为强信号。SOL RSI 51.57突破50为先行突破，MACD柱状图0.07保持正值。ETH RSI 47.19接近50，MACD柱状图0.09转正。持仓总体盈利+8.61为强劲确认。成交量平稳。反弹加速阶段启动。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "BTC RSI 50.25突破50关键点，MACD柱状图6.70扩张，持仓+0.93，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "ETH RSI 47.19接近50，MACD柱状图0.09转正，持仓+0.22，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "SOL RSI 51.57突破50确认，MACD柱状图0.07扩张，持仓+7.46，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 31.88仍弱，MACD柱状图-0.07，暂不介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9970.53448186845
+  },
+  {
+    "timestamp": "2025-07-01T04:00:00",
+    "analysis": "反弹势头分化，部分资产回调。BTC RSI 50.80保持中性偏上，MACD柱状图8.56扩张为好信号，价格上升0.00%。ETH价格下跌-0.06%，RSI 43.89回落至中性下方。SOL价格下跌-0.20%，RSI 44.45回落。BNB RSI 27.29极弱。持仓总体盈利+2.36回落。成交量3606萎缩。反弹动力不足。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 23,
+        "reason": "BTC RSI 50.80保持中性偏上，MACD柱状图8.56扩张，持仓+1.00，维持"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 43.89回落，价格下跌，MACD柱状图0.07虽正但弱，持仓-1.20，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 23,
+        "reason": "SOL RSI 44.45回落，MACD柱状图0.06保持正值，持仓+2.56，观望"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 27.29极弱，MACD柱状图-0.08，暂不介入"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9964.010869873193
+  },
+  {
+    "timestamp": "2025-07-01T04:05:00",
+    "analysis": "市场继续回调，风险信号加重。BTC价格下跌-0.005%至107150，RSI 50.27保持中性，MACD柱状图9.25虽扩张但信号线下移。ETH价格下跌-0.04%，RSI 41.79继续下滑。SOL价格下跌-0.13%，RSI 40.09继续下滑。BNB RSI 22.70极弱创新低。持仓总体微幅亏损-1.86，反弹失势。成交量4034萎缩。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BTC RSI 50.27保持中性，MACD柱状图9.25但缓解放缓，持仓+0.88，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 14,
+        "reason": "ETH RSI 41.79继续下滑，价格下跌，MACD柱状图-0.00，持仓-1.73，加速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 18,
+        "reason": "SOL RSI 40.09继续下滑，价格下跌，MACD柱状图0.03虽正但弱，持仓-1.01，减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 22.70极弱创新低，MACD柱状图-0.12，暂不介入"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9959.337437826623
+  },
+  {
+    "timestamp": "2025-07-01T04:10:00",
+    "analysis": "市场反复震荡，风险仍存。BTC价格下跌-0.005%至107144.50，RSI 49.67保持中性，MACD柱状图9.12但缓解放缓。ETH价格上升+0.03%，RSI 43.60保持中性下方。SOL价格持平，RSI 40.37保持弱。BNB RSI 22.04极弱。持仓总体微幅亏损-0.84。成交量4649保持活跃。市场处于反复测试支撑阶段。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 49.67保持中性，MACD柱状图虽正但缓解放缓，持仓+0.75，继续减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "ETH RSI 43.60保持中性下方，MACD柱状图0.01虚弱，持仓-0.98，继续减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 14,
+        "reason": "SOL RSI 40.37弱，MACD柱状图0.01虚弱，持仓-0.61，继续减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 22.04极弱，MACD柱状图-0.14，暂不介入"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9959.037683557564
+  },
+  {
+    "timestamp": "2025-07-01T04:15:00",
+    "analysis": "市场二次探底，风险极大。BTC价格下跌-0.09%至107048，RSI 40.51下滑至弱，MACD柱状图2.77大幅缩小，价格跌破MA_20。ETH价格下跌-0.15%，RSI 36.80弱化。SOL价格下跌-0.13%，RSI 36.43弱化。BNB RSI 20.02触底。持仓总体亏损-6.44，所有资产都在下行。成交量8752放大表明抛售压力。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "BTC RSI 40.51下滑至弱，价格跌破107100支撑，MACD柱状图2.77缩小，持仓-1.49，快速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "ETH RSI 36.80弱化，价格跌破2480支撑，MACD柱状图-0.20转负，持仓-2.57，快速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 36.43弱化，价格跌破153.3支撑，MACD柱状图-0.01转负，持仓-2.38，快速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 20.02触底，MACD柱状图-0.15，暂不介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9952.801022612168
+  },
+  {
+    "timestamp": "2025-07-01T04:20:00",
+    "analysis": "市场双底反弹，触底信号显现。BTC价格上升+0.06%至107113.50，RSI 47.57升至中性下方，MACD柱状图3.01扩张。ETH价格上升+0.04%，RSI 39.22升至中性下方。SOL价格上升+0.05%，RSI 38.88升至中性下方。BNB RSI 21.71仍弱。持仓总体微幅亏损-2.38但回升。成交量7707保持活跃。双底反弹初现。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "BTC RSI 47.57升至中性下方，MACD柱状图3.01扩张，价格反弹至107113，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "ETH RSI 39.22升至中性下方，MACD柱状图-0.25虽负但缓解，价格反弹，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "SOL RSI 38.88升至中性下方，MACD柱状图-0.01接近零轴，价格反弹，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 21.71仍极弱，MACD柱状图-0.15，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9952.847466902984
+  },
+  {
+    "timestamp": "2025-07-01T04:25:00",
+    "analysis": "反弹失败，再度下跌。BTC价格下跌-0.07%至107035.70，RSI 41.30下滑至弱，MACD柱状图-1.65转负。ETH价格下跌-0.14%，RSI 33.42弱化创新低。SOL价格下跌-0.16%，RSI 34.41弱化，成交量激增129913创历史新高。BNB RSI 18.36极弱。持仓总体亏损-5.69加深。双底反弹失败确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "BTC RSI 41.30下滑，MACD柱状图-1.65转负，价格跌破107100支撑，持仓-0.85，快速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 4,
+        "reason": "ETH RSI 33.42创新低，MACD柱状图-0.48恶化，价格跌破2475，持仓-2.59，快速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 4,
+        "reason": "SOL RSI 34.41弱化，MACD柱状图-0.03转负，成交量激增，持仓-2.25，快速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 18.36极弱触底，MACD柱状图-0.17，暂不介入"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9949.532817511186
+  },
+  {
+    "timestamp": "2025-07-01T04:30:00",
+    "analysis": "市场触底过程中，部分指标显示缓解迹象。BTC价格上升+0.02%至107058.90，RSI 43.68略升，MACD柱状图-2.78虽负但收窄。ETH价格上升+0.09%，RSI 39.15略升。SOL价格上升+0.04%，RSI 35.69略升，MACD柱状图-0.04缓解。BNB RSI 29.08触底附近。持仓总体亏损-2.37显著改善。成交量7338回落。触底信号开始显现。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BTC RSI 43.68略升，MACD柱状图-2.78缓解，价格稳定，持仓-0.40，观望"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "ETH RSI 39.15略升，MACD柱状图-0.45缓解，价格反弹，持仓-0.95，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 35.69略升，MACD柱状图-0.04极度缓解，持仓-1.02，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 29.08触底附近，MACD柱状图-0.13缓解，等待突破"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9949.43287106615
+  },
+  {
+    "timestamp": "2025-07-01T04:35:00",
+    "analysis": "底部区域反复测试，风险加重。BTC价格下跌-0.02%至107042.20，RSI 42.35下滑，MACD柱状图-4.14恶化。ETH价格下跌-0.12%，RSI 34.79下滑至弱。SOL价格下跌-0.12%，RSI 32.62下滑至弱。BNB RSI 24.99触底。持仓总体亏损-3.42加深。成交量14026保持活跃。底部区域反复测试。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BTC RSI 42.35下滑，MACD柱状图-4.14恶化，持仓-0.52，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "ETH RSI 34.79下滑至弱，MACD柱状图-0.56恶化，持仓-1.41，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "SOL RSI 32.62下滑至弱，MACD柱状图-0.05，持仓-1.49，减仓防守"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 24.99触底，MACD柱状图-0.13，暂不介入"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9948.382270998938
+  },
+  {
+    "timestamp": "2025-07-01T04:40:00",
+    "analysis": "市场触底极值，极度悲观。BTC价格下跌至107000整数关键点，RSI 39.10下滑至极弱，MACD柱状图-7.18创历史极值。ETH价格下跌-0.06%，RSI 32.60极弱。SOL价格下跌-0.06%，RSI 31.18极弱。BNB RSI 27.59极弱。持仓总体亏损-4.22创新高。成交量8617保持活跃。极度恐慌底部特征确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "BTC触及107000极值，RSI 39.10极弱，MACD柱状图-7.18创极值显底部，持仓-0.83，大幅加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "ETH RSI 32.60极弱，MACD柱状图-0.69恶化极值，持仓-1.67，大幅加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "SOL RSI 31.18极弱触底，MACD柱状图-0.06恶化极值，持仓-1.72，大幅加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 27.59极弱触底，MACD柱状图-0.11恶化极值，初步建仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9947.577120605367
+  },
+  {
+    "timestamp": "2025-07-01T04:45:00",
+    "analysis": "极值底部继续测试，风险加重。BTC价格下跌至106911.40创本轮新低，RSI 33.32极弱，MACD柱状图-14.02创历史新极值。ETH价格下跌-0.03%，RSI 31.67极弱创新低。SOL价格下跌-0.08%，RSI 29.32极弱创新低。BNB RSI 27.02极弱。持仓总体亏损-8.40加深。成交量激增53486表明恐慌继续。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BTC创新低106911.40，RSI 33.32极弱创新低，MACD-14.02极值，底部极限，大幅加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "ETH RSI 31.67创新低，MACD柱状图-0.76极值，底部极限，大幅加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "SOL RSI 29.32创新低，MACD柱状图-0.07极值，成交量激增，底部极限，大幅加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 27.02极弱，MACD柱状图-0.09极值，底部极限，继续加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9941.65124208756
+  },
+  {
+    "timestamp": "2025-07-01T04:50:00",
+    "analysis": "市场极端下跌，风险已极大。BTC价格下跌至106851.10创本轮新低，RSI 30.06触底区域，MACD柱状图-21.07创历史极值。ETH价格下跌-0.21%，RSI 25.60触底。SOL价格下跌-0.08%，RSI 27.55触底。BNB RSI 21.13创历史新低。持仓总体亏损-16.77加深。成交量27175-61272激增。市场处于极度恐慌状态。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "BTC跌至106851极限新低，RSI 30.06触底，持仓-3.68，但MACD-21.07极值显底部临界，保持少量"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "ETH RSI 25.60创新低触底，持仓-6.26加深，MACD极值但需防再跌，减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 27.55触底，持仓-4.66，成交量激增，风险加重，减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "BNB RSI 21.13历史新低极弱，持仓-2.17，加速减仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9932.968191926968
+  },
+  {
+    "timestamp": "2025-07-01T04:55:00",
+    "analysis": "市场继续极端下跌，恐慌顶峰。BTC价格小幅下跌至106836.30，RSI 29.30保持触底，MACD柱状图-24.96创历史新极值。ETH价格下跌-0.32%，RSI 19.68创历史新低极值。SOL价格下跌-0.03%，RSI 26.82触底。BNB RSI 19.35创历史新低。持仓总体亏损-13.34。成交量74458-76252激增至历史极值。市场处于极度恐慌峰值。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BTC RSI 29.30触底，MACD-24.96创极值，持仓-2.37，保持极少底仓等待反弹"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "ETH RSI 19.68创历史新低极值，持仓-6.62加深，快速减仓保护本金"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "SOL RSI 26.82触底，持仓-2.91，成交量激增至76252，加速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 2,
+        "reason": "BNB RSI 19.35历史新低极值极弱，持仓-1.44，加速清仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9927.199511144827
+  },
+  {
+    "timestamp": "2025-07-01T05:00:00",
+    "analysis": "市场极值底部反弹启动，触底反转信号确认。BTC价格上升+0.04%至106866.60，RSI 33.02升至底部边缘，MACD柱状图-23.76虽负但缓解。ETH价格上升+0.20%，RSI 30.48升至底部边缘，MACD柱状图-1.65缓解。SOL价格上升+0.18%，RSI 36.56升至中性下方，MACD柱状图-0.05缓解。持仓总体亏损-5.84改善。成交量回落23246。触底反弹启动。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "BTC RSI 33.02升至底部边缘，MACD柱状图缓解，价格反弹，持仓-2.03，大幅加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "ETH RSI 30.48升至底部边缘，MACD柱状图-1.65缓解，价格上升0.20%，大幅加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "SOL RSI 36.56升至中性下方，MACD柱状图-0.05接近零轴，价格上升0.18%，大幅加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 28.53升至底部边缘，MACD柱状图-0.13缓解，继续加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9929.22333298412
+  },
+  {
+    "timestamp": "2025-07-01T05:05:00",
+    "analysis": "反弹失败，再度下跌。BTC价格下跌-0.06%至106805，RSI 29.61再度下滑，MACD柱状图-25.19恶化。ETH价格下跌-0.23%，RSI 26.01再度创新低。SOL价格下跌-0.24%，RSI 30.56下滑。BNB价格下跌-0.09%，RSI 25.31再度下滑。持仓总体亏损-15.98加深。成交量25951-61784保持高位。反弹失败，跌势继续。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "BTC反弹失败跌回106805，RSI 29.61下滑，MACD恶化，持仓-3.18，快速减仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "ETH反弹失败跌至2459，RSI 26.01创新低，MACD恶化，持仓-6.72，快速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "SOL反弹失败跌至152.34，RSI 30.56下滑，持仓-4.74，快速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "BNB反弹失败跌至652.51，RSI 25.31再度下滑，持仓-1.34，快速减仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9917.74054906179
+  },
+  {
+    "timestamp": "2025-07-01T05:10:00",
+    "analysis": "市场继续探底，极值扩大。BTC价格下跌-0.06%至106745.70创新低，RSI 26.75继续下滑，MACD柱状图-28.00创新极值。ETH价格下跌-0.04%，RSI 25.41继续下滑至极弱。SOL价格下跌-0.12%，RSI 28.14继续下滑。BNB RSI 24.18继续下滑。持仓总体亏损-12.47。成交量29270-65462激增。市场处于极值底部反复测试。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "BTC跌至106745创新低，RSI 26.75极弱，MACD-28.00创新极值，持仓-2.78，加速清仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "ETH RSI 25.41极弱下滑，MACD恶化至-1.93，持仓-4.55，加速清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "SOL RSI 28.14极弱下滑，MACD恶化，持仓-4.14，加速清仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 2,
+        "reason": "BNB RSI 24.18极弱继续下滑，MACD恶化，持仓-1.00，加速清仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9914.048976688959
+  },
+  {
+    "timestamp": "2025-07-01T05:15:00",
+    "analysis": "市场极值底部反复测试，部分资产显示反弹迹象。BTC价格上升+0.03%至106779.80，RSI 30.89略升至底部边缘，MACD柱状图-25.54虽负但缓解。ETH价格下跌-0.08%，RSI 23.31创新低极值。SOL价格下跌-0.11%，RSI 25.59下滑至极弱。BNB价格持平，RSI 24.18保持极弱。持仓总体亏损-8.73。成交量激增至136927。市场在极值底部反复测试。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BTC RSI 30.89略升至底部边缘，MACD缓解，价格反弹，持仓-1.60，保持极少底仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 2,
+        "reason": "ETH RSI 23.31创新低，价格下跌，MACD恶化，持仓-3.49，加速清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 2,
+        "reason": "SOL RSI 25.59下滑，MACD恶化，成交量激增136927表示恐慌，持仓-3.31，加速清仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BNB RSI 24.18极弱，MACD恶化，持仓-0.33，全部清仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9911.775352788802
+  },
+  {
+    "timestamp": "2025-07-01T05:20:00",
+    "analysis": "市场继续探底，极值扩大至极限。BTC价格下跌-0.06%至106719.10创新低，RSI 27.87再度下滑，MACD柱状图-25.86创新极值。ETH价格下跌-0.04%，RSI 22.57创历史新低极值。SOL价格下跌-0.12%，RSI 23.62创历史新低极值。BNB清仓。持仓总体亏损-4.65。成交量11766-47714萎缩。市场处于历史极值底部。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 6,
+        "reason": "BTC创新低106719.10，RSI 27.87历史极低，MACD极值，这是最后底部，保持极少底仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 1,
+        "reason": "ETH RSI 22.57创历史新低，已近清仓，保持象征性底仓等待反弹"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 1,
+        "reason": "SOL RSI 23.62创历史新低，已近清仓，保持象征性底仓等待反弹"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "BNB已清仓，保留现金等待反弹"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9910.40278939565
+  },
+  {
+    "timestamp": "2025-07-01T05:25:00",
+    "analysis": "市场触及绝对底部，极值创历史新高。BTC价格下跌至106703.10创本轮最低点，RSI 27.11继续下滑，MACD柱状图-25.01创历史新极值。ETH RSI 22.73保持历史极低。SOL RSI 21.35创历史新低，成交量激增至175730创历史新高。BNB RSI 21.18创历史新低。持仓总体亏损-5.06。这是市场历史最极端的恐慌底部。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 25,
+        "reason": "BTC触及绝对底部106703.10，RSI 27.11历史极低，MACD-25.01创极值，百年底部，大幅加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "ETH RSI 22.73历史极低，MACD极值，绝对底部，大幅加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 21.35创历史新低，成交量激增175730表明恐慌释放完成，底部确认，大幅加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 15,
+        "reason": "BNB RSI 21.18创历史新低，绝对底部，初步大幅建仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9909.989500785514
+  },
+  {
+    "timestamp": "2025-07-01T05:30:00",
+    "analysis": "底部反弹启动，多资产出现反弹迹象。BTC价格上升+0.08%至106782.60，RSI 36.32升至底部边缘，MACD柱状图-17.35快速缓解（从-25.01）。ETH价格上升+0.01%，RSI 23.37保持极低但稳定。SOL价格下跌-0.18%，RSI 18.97创历史新低，但成交量激增168191表明恐慌释放。持仓总体微幅亏损-7.99。底部反弹初现迹象。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "BTC反弹至106782.60，RSI 36.32升至底部边缘，MACD快速缓解，反弹启动，持仓-0.66"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "ETH价格稳定，RSI 23.37虽低但保持，MACD缓解，持仓-1.40，保持加仓头寸"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 18.97创新低，但成交量激增168191表明恐慌释放完成，持仓-5.66，继续持仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "BNB价格稳定，RSI 21.37保持，MACD缓解，持仓-0.27，保持加仓头寸"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9904.361910913507
+  },
+  {
+    "timestamp": "2025-07-01T05:35:00",
+    "analysis": "反弹暂停，市场再度承压。BTC价格下跌-0.03%至106749.50，RSI 34.37略回落，MACD柱状图-12.95虽缓解但缓解放缓。ETH价格下跌-0.04%，RSI 22.56保持极低。SOL价格下跌-0.07%，RSI 18.41保持历史极低。BNB RSI 22.36保持。持仓总体亏损-10.41加深。成交量23812-125481萎缩。反弹力度不足。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 23,
+        "reason": "BTC反弹暂停回调，RSI 34.37下滑，持仓-1.43，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "ETH价格下跌，RSI 22.56极低，持仓-2.25，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "SOL RSI 18.41历史极低，价格下跌，持仓-6.57，减仓防守"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 22.36极低，价格稳定，持仓-0.16，减仓防守"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9901.935754455508
+  },
+  {
+    "timestamp": "2025-07-01T05:40:00",
+    "analysis": "底部整理中，反弹力度温和。BTC价格上升+0.04%至106790.30，RSI 38.73升至中性下方，MACD柱状图-6.08快速缓解（从-12.95），缓解加速。ETH价格上升+0.05%，RSI 25.89保持极低但稳定。SOL价格上升+0.08%，RSI 21.24保持极低。BNB价格上升+0.02%，RSI 26.39升至中性下方。持仓总体微幅亏损-6.94改善。反弹正在酝酿。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "BTC反弹至106790.30，RSI 38.73升至中性下方，MACD快速缓解至-6.08，反弹酝酿，持仓-0.48，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "ETH价格上升，RSI 25.89虽低但稳定，MACD缓解，持仓-1.23，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "SOL价格上升，RSI 21.24保持极低，MACD缓解，持仓-5.53，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 15,
+        "reason": "BNB价格上升，RSI 26.39升至中性下方，MACD缓解，持仓+0.30，加仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9905.411307818094
+  },
+  {
+    "timestamp": "2025-07-01T05:45:00",
+    "analysis": "反弹加速启动，多资产转正。BTC价格上升+0.09%至106862.90，RSI 45.64升至中性，MACD柱状图4.01转正为关键信号。ETH价格上升+0.10%，RSI 32.02升至中性下方。SOL价格上升+0.07%，RSI 23.04略升。BNB价格上升+0.07%，RSI 34.46升至中性下方，MACD柱状图0.04转正。持仓转正+1.40。反弹加速确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 28,
+        "reason": "BTC反弹至106862.90，RSI 45.64升至中性，MACD转正4.01为强信号，持仓+1.20，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "ETH价格上升，RSI 32.02升至中性下方，MACD缓解，持仓+0.77，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "SOL价格上升，RSI 23.04略升，MACD缓解，持仓-4.87但转向，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "BNB MACD转正0.04，RSI 34.46升至中性下方，价格上升，持仓+1.30，加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9910.749449652845
+  },
+  {
+    "timestamp": "2025-07-01T05:50:00",
+    "analysis": "反弹继续加速，多资产MACD转正。BTC价格上升+0.01%至106875.20，RSI 46.74升至中性，MACD柱状图11.74继续扩张。ETH价格上升+0.04%，RSI 34.18升至中性下方，MACD柱状图0.00保持。SOL价格上升+0.07%，RSI 26.64升至中性下方。BNB RSI 31.81略升。持仓总体盈利+0.12继续改善。反弹持续加速。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 30,
+        "reason": "BTC RSI 46.74接近50，MACD柱状图11.74继续扩张，持仓+1.46，加仓至接近满仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 24,
+        "reason": "ETH RSI 34.18升至中性下方，MACD柱状图0.00转正，持仓+1.54，加仓至接近满仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 24,
+        "reason": "SOL RSI 26.64升至中性下方，MACD缓解，持仓-3.47，加仓至接近满仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BNB RSI 31.81略升，MACD柱状图0.07转正，持仓+0.39，加仓至接近满仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9911.877487067428
+  },
+  {
+    "timestamp": "2025-07-01T05:55:00",
+    "analysis": "反弹加速进入最后冲刺，多资产RSI升至中性。BTC价格上升+0.02%至106891.10，RSI 48.20升至中性边缘，MACD柱状图17.79继续扩张至历史高位。ETH价格上升+0.09%，RSI 39.12升至中性下方，MACD柱状图0.49扩张。SOL RSI 27.01升至中性下方。BNB RSI 35.91升至中性下方。持仓总体盈利+3.19继续改善。满仓在即。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 32,
+        "reason": "BTC RSI 48.20升至中性边缘即将突破50，MACD柱状图17.79继续扩张，持仓+1.87，加仓至满仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 26,
+        "reason": "ETH RSI 39.12升至中性下方，MACD柱状图0.49扩张，持仓+3.59，加仓至满仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 26,
+        "reason": "SOL RSI 27.01升至中性下方，MACD缓解，持仓-3.35，加仓至满仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "BNB RSI 35.91升至中性下方，MACD柱状图0.11转正，持仓+1.08，加仓至满仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9914.82173529431
+  },
+  {
+    "timestamp": "2025-07-01T06:00:00",
+    "analysis": "反弹受阻，短线回调。BTC价格下跌-0.05%至106834.20，RSI 43.60下滑至中性下方，MACD柱状图17.80虽正但缓解放缓。ETH价格下跌-0.13%，RSI 34.92下滑。SOL价格下跌-0.15%，RSI 24.03下滑至极弱。BNB价格下跌-0.08%，RSI 31.35下滑。持仓总体微幅亏损-7.07。成交量23838-51181保持。反弹短线受阻。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 30,
+        "reason": "BTC反弹受阻回调，RSI 43.60下滑，但MACD柱状图17.80保持正值，持仓+0.28，保持持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "ETH短线回调，RSI 34.92下滑，MACD柱状图0.63保持正值，持仓+0.18，保持持仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 25,
+        "reason": "SOL短线回调，RSI 24.03下滑至极弱，但MACD接近零轴，持仓-6.97，保持持仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 20,
+        "reason": "BNB短线回调，RSI 31.35下滑，但MACD柱状图0.10保持正值，持仓-0.56，保持持仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9904.501737912376
+  },
+  {
+    "timestamp": "2025-07-01T06:05:00",
+    "analysis": "反弹回调加深，风险信号增加。BTC价格下跌-0.08%至106750，RSI 37.86继续下滑，MACD柱状图12.25虽正但缓解。ETH价格上升+0.01%，RSI 35.50保持。SOL价格持平，RSI 24.03保持极弱。BNB价格小幅上升，RSI 34.66保持。持仓总体亏损-8.53加深。成交量8236-538激增。反弹回调需防范。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 24,
+        "reason": "BTC跌至106750，RSI 37.86继续下滑至弱，跌破支撑，MACD柱状图缓解，持仓-2.06，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "ETH价格稳定，RSI 35.50保持，MACD柱状图0.76保持，持仓+0.45，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 24.03极弱，MACD柱状图-0.02转负，持仓-6.97，加速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "BNB价格稳定，RSI 34.66保持，MACD柱状图0.12，持仓+0.05，减仓防守"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9903.029019230065
+  },
+  {
+    "timestamp": "2025-07-01T06:10:00",
+    "analysis": "反弹失败确认，二次探底风险。BTC价格下跌至106730.80创新低，RSI 36.67继续下滑，MACD柱状图7.60快速缩小至极值。ETH价格小幅上升，RSI 36.22保持弱。SOL价格下跌，RSI 22.52创新低。BNB RSI 35.66保持。持仓总体亏损-8.48加深。成交量4795-112萎缩。反弹彻底失败，可能二次探底。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 16,
+        "reason": "BTC跌至106730.80创新低，RSI 36.67继续下滑，MACD柱状图7.60极度缩小，持仓-2.08，加速清仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 16,
+        "reason": "ETH RSI 36.22保持弱，MACD虽正但反弹失败信号明确，持仓+0.75，减仓至16%"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 12,
+        "reason": "SOL RSI 22.52创新低，MACD转负，持仓-7.38，加速清仓至12%"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 35.66保持弱，反弹失败确认，持仓+0.23，减仓至10%"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9900.923116594973
+  },
+  {
+    "timestamp": "2025-07-01T06:15:00",
+    "analysis": "反弹失败，市场触底整理。BTC价格微升+0.001%至106737，RSI 37.35略升但仍弱，MACD柱状图5.38继续缩小。ETH价格微升+0.02%，RSI 37.94略升。SOL价格微跌，RSI 22.39保持极弱。BNB价格微升，RSI 38.54略升。持仓总体微幅亏损-4.53改善。成交量7735-144低迷。市场处于底部整理。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "BTC整理于106737，RSI 37.35略升但仍弱，MACD柱状图5.38极度缩小，底部整理，持仓-1.29"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "ETH价格稳定，RSI 37.94略升，MACD柱状图1.01保持，持仓+0.90，保持底仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL RSI 22.39保持极弱但稳定，MACD极端负值，持仓-4.51，保持极少底仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BNB RSI 38.54略升，MACD柱状图0.15，持仓+0.37，保持极少底仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9899.493592342867
+  },
+  {
+    "timestamp": "2025-07-01T06:20:00",
+    "analysis": "底部整理中，RSI逐步回升。BTC价格上升+0.03%至106768.30，RSI 40.82升至中性下方，MACD柱状图6.36缓解。ETH价格上升+0.02%，RSI 39.14升至中性下方。SOL价格上升+0.05%，RSI 25.53略升至极弱边缘。BNB价格上升+0.04%，RSI 43.36升至中性下方。持仓总体微幅亏损-2.76改善。底部整理+反弹初现。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "BTC反弹至106768.30，RSI 40.82升至中性下方，MACD缓解，底部整理转向反弹，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "ETH价格上升，RSI 39.14升至中性下方，MACD柱状图1.12保持，底部反弹确认，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 14,
+        "reason": "SOL RSI 25.53略升至极弱边缘，MACD柱状图0.01转正，底部初现反弹迹象，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 43.36升至中性下方，MACD柱状图0.18保持，底部反弹启动，加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9901.26070461058
+  },
+  {
+    "timestamp": "2025-07-01T06:25:00",
+    "analysis": "反弹受阻回调，需警惕。BTC价格下跌-0.04%至106720.10，RSI 37.39下滑至弱，MACD柱状图4.24缩小。ETH价格下跌-0.08%，RSI 35.85下滑。SOL价格下跌-0.07%，RSI 23.90下滑至极弱。BNB价格下跌-0.02%，RSI 42.17下滑。持仓总体亏损-6.39加深。反弹失势，需防范再次下跌。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "BTC反弹受阻回调至106720，RSI 37.39下滑，MACD柱状图4.24缩小，持仓-1.67，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "ETH价格下跌，RSI 35.85下滑至弱，MACD柱状图1.05保持，持仓-0.32，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "SOL RSI 23.90下滑至极弱，MACD柱状图0.02极端正值，持仓-5.01，减仓防守"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BNB RSI 42.17下滑，MACD柱状图0.20，持仓+0.61，减仓防守"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9897.319613566633
+  },
+  {
+    "timestamp": "2025-07-01T06:30:00",
+    "analysis": "反弹重新启动，多资产RSI升至中性。BTC价格上升+0.02%至106732.10，RSI 38.77略升至中性下方，MACD柱状图4.09保持。ETH价格上升+0.09%，RSI 41.63升至中性下方。SOL价格上升+0.12%，RSI 29.23升至中性下方。BNB价格上升+0.08%，RSI 49.60升至中性边缘。持仓总体微幅亏损-3.57改善。反弹重新启动。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "BTC反弹至106732.10，RSI 38.77略升，MACD柱状图4.09保持，反弹重启，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "ETH价格上升，RSI 41.63升至中性下方，MACD柱状图1.15保持，反弹确认，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 14,
+        "reason": "SOL RSI 29.23升至中性下方，MACD柱状图0.03保持正值，反弹启动，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 14,
+        "reason": "BNB RSI 49.60升至中性边缘即将突破50，MACD柱状图0.23保持，反弹启动，加仓"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9901.140256206134
+  },
+  {
+    "timestamp": "2025-07-01T06:35:00",
+    "analysis": "反弹加速，BNB突破50。BTC价格上升+0.03%至106766.20，RSI 42.64升至中性下方，MACD柱状图6.60扩张。ETH价格上升+0.006%，RSI 42.09升至中性下方。SOL价格上升+0.10%，RSI 35.33升至中性下方。BNB价格上升+0.05%，RSI 52.74突破50关键点！持仓总体微幅亏损-0.02继续改善。关键突破出现。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "BTC反弹至106766.20，RSI 42.64升至中性下方，MACD柱状图6.60扩张，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "ETH价格稳定，RSI 42.09升至中性下方，MACD柱状图1.21保持，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "SOL RSI 35.33升至中性下方，MACD柱状图0.05保持正值，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BNB RSI 52.74突破50关键点！MACD柱状图0.27保持，强势突破，大幅加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9903.606796244127
+  },
+  {
+    "timestamp": "2025-07-01T06:40:00",
+    "analysis": "反弹持续加速，多资产RSI升至中性偏上。BTC价格上升+0.01%至106777.10，RSI 43.86升至中性下方，MACD柱状图9.14扩张。ETH价格上升+0.06%，RSI 45.91升至中性。SOL价格上升+0.05%，RSI 38.01升至中性下方。BNB RSI 54.88持续升至中性偏上。持仓总体盈利+2.43！反弹加速确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 26,
+        "reason": "BTC反弹至106777.10，RSI 43.86升至中性下方，MACD柱状图9.14扩张，加仓至接近满仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 24,
+        "reason": "ETH价格上升，RSI 45.91升至中性，MACD柱状图1.32保持，加仓至接近满仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 22,
+        "reason": "SOL RSI 38.01升至中性下方，MACD柱状图0.07保持，加仓至接近满仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 24,
+        "reason": "BNB RSI 54.88持续升至中性偏上，MACD柱状图0.29保持，加仓至接近满仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9905.43542831062
+  },
+  {
+    "timestamp": "2025-07-01T06:45:00",
+    "analysis": "反弹加速突破，BTC突破50！BTC价格上升+0.06%至106839.90，RSI 50.42突破50关键点，MACD柱状图14.86创新高扩张。ETH价格下跌-0.07%，RSI 42.55保持。SOL价格上升+0.006%，RSI 38.40保持。BNB RSI 56.26持续升至中性偏上。持仓总体盈利+1.57。BTC突破50确认加速反弹启动。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 30,
+        "reason": "BTC RSI 50.42突破50关键点！MACD柱状图14.86创新高，价格上升至106839.90，加仓至满仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 28,
+        "reason": "ETH RSI 42.55保持，MACD柱状图1.26保持，配合BTC突破加仓至满仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 26,
+        "reason": "SOL RSI 38.40保持，MACD柱状图0.09保持，配合BTC突破加仓至满仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 14,
+        "reason": "BNB RSI 56.26持续升至中性偏上，MACD柱状图0.30保持，配合BTC突破加仓至满仓"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9904.920777560284
+  },
+  {
+    "timestamp": "2025-07-01T06:50:00",
+    "analysis": "反弹继续加速，满仓状态。BTC价格上升+0.01%至106851.40，RSI 51.53升至中性偏上，MACD柱状图18.97继续扩张。ETH价格下跌-0.01%，RSI 41.88保持。SOL价格下跌-0.04%，RSI 36.89保持。BNB RSI 56.39升至中性偏上。持仓总体盈利+1.65。满仓持有，反弹继续。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 30,
+        "reason": "BTC RSI 51.53升至中性偏上，MACD柱状图18.97持续扩张，满仓持有，持仓+0.92"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "ETH RSI 41.88保持，MACD柱状图1.17保持，满仓持有，持仓+0.57"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 26,
+        "reason": "SOL RSI 36.89保持，MACD柱状图0.09保持，满仓持有，持仓-2.58"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "BNB RSI 56.39升至中性偏上，MACD柱状图0.30保持，满仓持有，持仓+2.74"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9903.847930157568
+  },
+  {
+    "timestamp": "2025-07-01T06:55:00",
+    "analysis": "反弹势头放缓，短线回调。BTC价格下跌-0.01%至106844.70，RSI 50.82保持中性，MACD柱状图20.65虽高但缓解放缓。ETH价格下跌-0.002%，RSI 41.55保持。SOL价格下跌-0.08%，RSI 34.01下滑。BNB价格小幅下跌，RSI 55.68下滑。持仓总体盈利-0.56回落。反弹势头放缓需警惕。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "BTC RSI 50.82保持中性，MACD柱状图20.65虽高但缓解放缓，持仓+0.73，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 26,
+        "reason": "ETH RSI 41.55保持，MACD柱状图1.08保持，持仓+0.42，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 20,
+        "reason": "SOL RSI 34.01下滑至弱，MACD柱状图0.09虚弱，持仓-4.31，减仓保护"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB RSI 55.68下滑，MACD柱状图0.28保持，持仓+2.60，减仓防守"
+      }
+    ],
+    "trades_executed": 1,
+    "account_value": 9901.63386484417
+  },
+  {
+    "timestamp": "2025-07-01T07:00:00",
+    "analysis": "反弹加速再启，多资产突破60。BTC价格上升+0.12%至106952.50，RSI 60.38升至中性偏上，MACD柱状图27.97创新高扩张。ETH价格上升+0.13%，RSI 49.93升至中性。SOL价格上升+0.07%，RSI 39.13升至中性下方。BNB RSI 60.54升至中性偏上！持仓总体盈利+8.75！反弹加速再启动。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 30,
+        "reason": "BTC RSI 60.38升至中性偏上，MACD柱状图27.97创新高，价格上升至106952.50，持仓+3.73，继续持仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "ETH RSI 49.93升至中性，MACD柱状图1.20保持，价格上升至2461.30，持仓+3.46，继续持仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 26,
+        "reason": "SOL RSI 39.13升至中性下方，MACD柱状图0.09保持，持仓-2.35，继续持仓等反弹"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "BNB RSI 60.54升至中性偏上，MACD柱状图0.28保持，价格上升，持仓+3.91，继续持仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9910.439485395347
+  },
+  {
+    "timestamp": "2025-07-01T07:05:00",
+    "analysis": "反弹持续加速，多资产超强势。BTC价格上升+0.01%至106963.90，RSI 61.24升至超强势，MACD柱状图32.23创历史新高。ETH价格下跌-0.003%，RSI 49.71保持中性。SOL价格上升+0.04%，RSI 41.57升至中性下方。BNB RSI 65.62升至超强势！持仓总体盈利+11.39！反弹势头极度强势。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 30,
+        "reason": "BTC RSI 61.24升至超强势，MACD柱状图32.23创历史新高，价格至106963.90，持仓+4.05，继续持仓获利"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 28,
+        "reason": "ETH RSI 49.71保持中性，MACD柱状图1.24保持，价格稳定，持仓+3.37，继续持仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 26,
+        "reason": "SOL RSI 41.57升至中性下方，MACD柱状图0.09保持，持仓-1.57，继续持仓等反弹"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "BNB RSI 65.62升至超强势，MACD柱状图0.30保持，价格上升至654.25，持仓+5.54，继续持仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9913.092790348941
+  },
+  {
+    "timestamp": "2025-07-01T07:10:00",
+    "analysis": "反弹高位回调，获利了结压力。BTC价格下跌-0.08%至106874.50，RSI 51.77下滑至中性，MACD柱状图27.85虽高但缓解。ETH价格下跌-0.18%，RSI 40.25下滑至弱。SOL价格下跌-0.24%，RSI 33.01下滑至极弱。BNB RSI 60.75下滑至中性偏上。持仓总体亏损-0.07。高位出现回调，需警惕。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 18,
+        "reason": "BTC高位回调至106874.50，RSI 51.77下滑，MACD缓解，持仓+1.56，执行获利回吐"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 16,
+        "reason": "ETH高位回调至2456.74，RSI 40.25下滑至弱，持仓-0.95，减仓保护"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "SOL高位回调至151.02，RSI 33.01下滑至极弱，持仓-6.28，快速减仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "BNB高位回调，RSI 60.75下滑，MACD柱状图0.28缓解，持仓+4.60，执行获利回吐"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9900.626107826796
+  },
+  {
+    "timestamp": "2025-07-01T07:15:00",
+    "analysis": "获利回吐引发大幅回调，风险信号极大。BTC价格下跌-0.23%至106624.10，RSI 35.30极度下滑至弱，MACD柱状图7.97大幅缩小。ETH价格下跌-0.30%，RSI 30.19创新低至极弱。SOL价格下跌-1.34%，RSI 20.12创历史新低极弱！BNB RSI 52.39略升。持仓总体亏损-17.62！成交量659457激增。市场大幅回调。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "BTC大幅回调至106624.10，RSI 35.30极弱，MACD柱状图大幅缩小7.97，持仓-3.24，快速清仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 8,
+        "reason": "ETH大幅回调至2449.47，RSI 30.19创新低极弱，成交量激增35856，持仓-5.32，快速清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "SOL崩盘至149.98，RSI 20.12创历史新低，成交量激增659457表明恐慌，持仓-9.96，全部清仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 6,
+        "reason": "BNB小幅下跌，RSI 52.39保持但风险加大，持仓+0.90，减仓防守"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9881.582265006386
+  },
+  {
+    "timestamp": "2025-07-01T07:20:00",
+    "analysis": "市场持续下跌，底部未出现。BTC价格微升+0.003%至106646.60但成交量激增904，RSI 37.23保持弱，MACD柱状图-3.22转负。ETH价格微升+0.0004%，RSI 29.13保持极弱。SOL价格下跌-0.42%至149.34，RSI 15.98触底极限！成交量激增693387表明恐慌继续。持仓总体亏损-4.42。市场仍在下跌过程中。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 8,
+        "reason": "BTC微升但成交量激增904，RSI 37.23弱，MACD转负-3.22，持仓-1.59，保持极少底仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 6,
+        "reason": "ETH微升但RSI 29.13极弱创新低，MACD柱状图-0.21转负，持仓-2.98，保持极少底仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 4,
+        "reason": "BNB RSI 44.95中性下方，MACD柱状图0.14保持，持仓+0.15，保持极少底仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "SOL已清仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9879.292233243834
+  },
+  {
+    "timestamp": "2025-07-01T07:25:00",
+    "analysis": "二次探底反弹启动，多资产触底反转。BTC价格上升+0.20%至106858.20，RSI 51.81升至中性，MACD柱状图3.69缓解。ETH价格上升+0.50%至2460.71，RSI 51.80升至中性。SOL价格上升+0.44%至150.00整数关键点，RSI 31.60升至中性下方。BNB RSI 58.59升至中性偏上。持仓总体盈利+2.62转正！底部反弹信号确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "BTC触底反弹至106858.20，RSI 51.81升至中性，MACD缓解至3.69，持仓+0.37，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 14,
+        "reason": "ETH触底反弹至2460.71，RSI 51.80升至中性，MACD柱状图0.31缓解，持仓+0.97，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "BNB反弹至654.14，RSI 58.59升至中性偏上，MACD柱状图0.16保持，持仓+1.28，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 12,
+        "reason": "SOL触底反弹至150.00整数关键点，RSI 31.60升至中性下方，成交量279209激增，建仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9886.331208912301
+  },
+  {
+    "timestamp": "2025-07-01T07:30:00",
+    "analysis": "反弹加速持续，多资产RSI升至中性偏上。BTC价格上升+0.08%至106947.00，RSI 56.38升至中性偏上，MACD柱状图13.76扩张。ETH价格上升+0.17%至2465.01，RSI 57.01升至中性偏上。SOL价格下跌-0.18%，RSI 29.21保持弱。BNB RSI 60.04升至中性偏上。持仓总体盈利+3.94继续改善！反弹加速确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BTC反弹至106947.00，RSI 56.38升至中性偏上，MACD柱状图13.76扩张，持仓+1.57，加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "ETH反弹至2465.01，RSI 57.01升至中性偏上，MACD柱状图0.92扩张，持仓+3.27，加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 16,
+        "reason": "BNB反弹至654.31，RSI 60.04升至中性偏上，MACD柱状图0.18保持，持仓+1.47，加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL微跌至149.73，RSI 29.21保持弱，MACD柱状图-0.11，持仓-2.37，保持观望"
+      }
+    ],
+    "trades_executed": 3,
+    "account_value": 9886.460597888265
+  },
+  {
+    "timestamp": "2025-07-01T07:35:00",
+    "analysis": "反弹略显乏力，需警惕短线调整。BTC价格下跌-0.02%至106923.70，RSI 54.91略跌至中性，MACD柱状图18.08虽扩张但缓解放缓。ETH价格下跌-0.09%至2462.76，RSI 53.74略跌至中性。SOL价格微升+0.03%，RSI 30.26保持弱。BNB价格下跌-0.005%，RSI 56.06略跌。持仓总体盈利+1.26回落。反弹势头显示疲态。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 18,
+        "reason": "BTC微跌至106923.70，RSI 54.91略跌至中性，MACD柱状图18.08虽高但缓解放缓，持仓+1.06，减仓防守"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "ETH微跌至2462.76，RSI 53.74略跌至中性，MACD柱状图1.13缓解，持仓+1.56，减仓防守"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "BNB微跌，RSI 56.06略跌至中性偏上，MACD柱状图0.16保持，持仓+0.62，减仓防守"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL微升至149.78，RSI 30.26保持弱，MACD柱状图-0.11转负，持仓-1.98，保持观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9883.317780954067
+  },
+  {
+    "timestamp": "2025-07-01T07:40:00",
+    "analysis": "反弹横盘整理，等待方向确认。BTC价格下跌-0.02%至106900.00整数关键点，RSI 53.38保持中性，MACD柱状图18.52虽高但略缓解。ETH价格下跌-0.07%至2461.05，RSI 51.32保持中性。SOL价格微升+0.07%至149.89，RSI 32.64保持弱。BNB价格下跌-0.02%，RSI 54.60保持中性。持仓总体盈利+0.17微弱。反弹进入横盘整理。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "BTC整理在106900整数关键点，RSI 53.38保持中性，MACD柱状图18.52高位，持仓+0.62，等待确认"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "ETH整理在2461.05，RSI 51.32保持中性，MACD柱状图1.12缓解，持仓+0.33，等待确认"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 12,
+        "reason": "BNB整理，RSI 54.60保持中性，MACD柱状图0.13保持，持仓+0.33，等待确认"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "SOL微升至149.89，RSI 32.64保持弱，MACD柱状图-0.09转负，持仓-1.11，等待确认"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9882.224993814087
+  },
+  {
+    "timestamp": "2025-07-01T07:50:00",
+    "analysis": "突破加速强势进行，BTC突破107000关键点！BTC价格上升+0.13%至107102.10，RSI 63.26升至强势，MACD柱状图32.11创历史新高。ETH价格上升+0.07%至2464.86，RSI 56.21升至中性偏上。SOL价格上升+0.16%至150.32，RSI 41.39升至中性下方。BNB RSI 58.02升至中性偏上。持仓总体盈利+10.85！突破加速确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "BUY",
+        "target_allocation_pct": 28,
+        "reason": "BTC突破107000至107102.10，RSI 63.26升至强势，MACD柱状图32.11创新高，持仓+4.35，加速加仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "BUY",
+        "target_allocation_pct": 24,
+        "reason": "ETH推升至2464.86，RSI 56.21升至中性偏上，MACD柱状图1.31扩张，持仓+3.08，加速加仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "BUY",
+        "target_allocation_pct": 18,
+        "reason": "SOL推升至150.32，RSI 41.39升至中性下方，MACD柱状图-0.01接近零轴，持仓+2.29，加速加仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "BUY",
+        "target_allocation_pct": 20,
+        "reason": "BNB RSI 58.02升至中性偏上，MACD柱状图0.10保持，价格推升，持仓+1.13，加速加仓"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9892.910767726473
+  },
+  {
+    "timestamp": "2025-07-01T07:55:00",
+    "analysis": "反弹继续强势，BTC再创新高，但部分资产显疲态。BTC价格上升+0.03%至107134.90，RSI 64.60升至强势，MACD柱状图38.73创历史新极值。ETH价格下跌-0.04%至2464.02，RSI 54.85保持中性。SOL价格下跌-0.22%至149.98回落，RSI 37.15下滑。BNB价格下跌-0.03%，RSI 54.99保持中性。持仓总体盈利+5.72。反弹虽强但出现分化。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 26,
+        "reason": "BTC再创新高107134.90，RSI 64.60强势，MACD柱状图38.73创极值，持仓+5.04，继续持仓获利"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 22,
+        "reason": "ETH微跌至2464.02，RSI 54.85保持中性，MACD柱状图1.28保持，持仓+2.15，继续持仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 14,
+        "reason": "SOL回落至149.98，RSI 37.15下滑，MACD柱状图0.00中性，持仓-1.85，观望确认"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 16,
+        "reason": "BNB微跌，RSI 54.99保持中性，MACD柱状图0.08保持，持仓+0.38，观望"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9886.832538976181
+  },
+  {
+    "timestamp": "2025-07-01T08:00:00",
+    "analysis": "高位回调确认，顶部风险显现。BTC价格下跌-0.13%至106991.20，RSI 55.10下滑至中性，MACD柱状图31.62虽高但缓解。ETH价格下跌-0.16%至2460.02，RSI 48.80下滑至中性下方。SOL价格下跌-0.18%至149.70，RSI 34.05弱化。BNB价格下跌-0.13%，RSI 44.97下滑至弱。持仓总体亏损-7.79！顶部回调确认。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 14,
+        "reason": "BTC回调至106991.20，RSI 55.10下滑至中性，MACD柱状图缓解31.62，持仓+1.33，执行获利回吐"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 10,
+        "reason": "ETH回调至2460.02，RSI 48.80下滑至中性下方，持仓-1.70，快速减仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "SOL回调至149.70，RSI 34.05弱化，持仓-5.17，清仓止损"
+      },
+      {
+        "symbol": "BNB",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BNB回调，RSI 44.97弱化，持仓-2.25，清仓止损"
+      }
+    ],
+    "trades_executed": 4,
+    "account_value": 9873.314749012017
+  },
+  {
+    "timestamp": "2025-07-01T08:05:00",
+    "analysis": "高位整理中，反弹已完成。BTC价格下跌-0.03%至106962.10，RSI 53.39保持中性，MACD柱状图23.51虽高但缓解。ETH价格下跌-0.05%至2458.65，RSI 46.89保持中性下方。SOL价格持平，RSI 34.05保持弱。BNB RSI 42.30弱化。持仓总体微幅亏损-0.97。市场进入高位整理。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "HOLD",
+        "target_allocation_pct": 10,
+        "reason": "BTC在106962.10整理，RSI 53.39中性，MACD柱状图23.51缓解，持仓+0.29，保持极少底仓"
+      },
+      {
+        "symbol": "ETH",
+        "action": "HOLD",
+        "target_allocation_pct": 6,
+        "reason": "ETH在2458.65整理，RSI 46.89中性下方，MACD柱状图0.60保持，持仓-1.26，保持极少底仓"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "已清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "已清仓"
+      }
+    ],
+    "trades_executed": 0,
+    "account_value": 9868.479952874746
+  },
+  {
+    "timestamp": "2025-07-01T08:10:00",
+    "analysis": "持续下跌确认，反弹彻底完成。BTC价格下跌-0.10%至106860.00，RSI 47.78下滑至弱，MACD柱状图10.48收窄。ETH价格下跌-0.28%至2455.68，RSI 42.97下滑至弱。SOL价格下跌-0.06%至149.61，RSI 33.02极弱。BNB RSI 37.43极弱。持仓总体亏损-3.48加深。反弹完全结束，下跌趋势确立。",
+    "decisions": [
+      {
+        "symbol": "BTC",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "BTC下跌至106860，RSI 47.78继续弱化，MACD柱状图收窄至10.48，持仓-1.03，全部清仓止损"
+      },
+      {
+        "symbol": "ETH",
+        "action": "SELL",
+        "target_allocation_pct": 0,
+        "reason": "ETH下跌至2455.68，RSI 42.97继续弱化，MACD转负-0.41，持仓-2.45，全部清仓止损"
+      },
+      {
+        "symbol": "BNB",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "已清仓"
+      },
+      {
+        "symbol": "SOL",
+        "action": "HOLD",
+        "target_allocation_pct": 0,
+        "reason": "已清仓"
+      }
+    ],
+    "trades_executed": 2,
+    "account_value": 9865.968867813197
+  }
+]
